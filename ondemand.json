@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T07:17:18",
+ "updated": "2026-12-30T07:42:39",
  "shows": [
   {
    "name": "Concepts of Faith with Charles Capps",
@@ -72,6 +72,17 @@
     "Recent Episodes"
    ],
    "episodes": [
+    {
+     "id": "f5251347-4690-489e-8419-6c6e92f05f54",
+     "title": "Glory Road TV with Dr. Candice Smithyman - December 29, 2026",
+     "description": "Glory Road TV with Dr. Candice Smithyman - December 29, 2026 - Glory Road TV with Dr. Candice Smithyman, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1710,
+     "airDate": "2026-12-29",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/f5251347-4690-489e-8419-6c6e92f05f54",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/f5251347-4690-489e-8419-6c6e92f05f54/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/f5251347-4690-489e-8419-6c6e92f05f54/thumbnail.jpg"
+    },
     {
      "id": "bbe2db1d-1658-4013-88d7-8332549c8df0",
      "title": "Glory Road TV with Dr. Candice Smithyman - December 28, 2026",
@@ -759,6 +770,17 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/844c0d47-32f0-4470-9906-6636588ccb94",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/844c0d47-32f0-4470-9906-6636588ccb94/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/844c0d47-32f0-4470-9906-6636588ccb94/thumbnail.jpg"
+    },
+    {
+     "id": "3f11d0bf-cff1-4f14-8547-805c0bc21d6b",
+     "title": "Miracle Word Today with Marilyn Hickey - December 9, 2026",
+     "description": "Miracle Word Today with Marilyn Hickey - December 9, 2026 - Miracle Word Today with Marilyn Hickey, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2026-12-09",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/3f11d0bf-cff1-4f14-8547-805c0bc21d6b",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/3f11d0bf-cff1-4f14-8547-805c0bc21d6b/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/3f11d0bf-cff1-4f14-8547-805c0bc21d6b/thumbnail.jpg"
     }
    ]
   },
@@ -792,6 +814,17 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/352408fc-3f40-4c41-9fa4-80675932d35c",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/352408fc-3f40-4c41-9fa4-80675932d35c/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/352408fc-3f40-4c41-9fa4-80675932d35c/thumbnail.jpg"
+    },
+    {
+     "id": "e721aefe-76f9-4ceb-9405-617e8bc512b2",
+     "title": "Episode 38 - Abby Trivett",
+     "description": "Episode 38 - Abby Trivett - The James Epperly Show, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1812,
+     "airDate": "2026-11-29",
+     "firstAired": "2026-11-29 13:30",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/e721aefe-76f9-4ceb-9405-617e8bc512b2",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/e721aefe-76f9-4ceb-9405-617e8bc512b2/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/e721aefe-76f9-4ceb-9405-617e8bc512b2/thumbnail.jpg"
     },
     {
      "id": "2ed45014-e8ec-4b2b-9db9-e8414b167042",

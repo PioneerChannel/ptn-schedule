@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:10:36",
+ "updated": "2026-12-30T15:13:37",
  "shows": [
   {
    "name": "Concepts of Faith with Charles Capps",
@@ -159,6 +159,17 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/497b1bfd-3558-4230-91eb-5122a21c7c9a",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/497b1bfd-3558-4230-91eb-5122a21c7c9a/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/497b1bfd-3558-4230-91eb-5122a21c7c9a/thumbnail.jpg"
+    },
+    {
+     "id": "cff86e9d-5b26-4218-8f7e-b356be1f668c",
+     "title": "Glory Road TV with Dr. Candice Smithyman - December 3, 2026",
+     "description": "Glory Road TV with Dr. Candice Smithyman - December 3, 2026 - Glory Road TV with Dr. Candice Smithyman, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1710,
+     "airDate": "2026-12-03",
+     "firstAired": "2026-12-03 17:30",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/cff86e9d-5b26-4218-8f7e-b356be1f668c",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/cff86e9d-5b26-4218-8f7e-b356be1f668c/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/cff86e9d-5b26-4218-8f7e-b356be1f668c/thumbnail.jpg"
     }
    ]
   },
@@ -279,6 +290,50 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/9d713204-ee3b-4157-b462-d95cf3800b8f",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/9d713204-ee3b-4157-b462-d95cf3800b8f/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/9d713204-ee3b-4157-b462-d95cf3800b8f/thumbnail.jpg"
+    },
+    {
+     "id": "80f2c737-545f-425d-ae5a-922ea5d4bacd",
+     "title": "God's View - December 4, 2026",
+     "description": "God's View - December 4, 2026 - God's View, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1710,
+     "airDate": "2026-12-04",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/80f2c737-545f-425d-ae5a-922ea5d4bacd",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/80f2c737-545f-425d-ae5a-922ea5d4bacd/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/80f2c737-545f-425d-ae5a-922ea5d4bacd/thumbnail.jpg"
+    },
+    {
+     "id": "4fd1ff0f-6c03-4101-8534-0880c7f9327b",
+     "title": "GV Common Misconseption #3 10-25-26",
+     "description": "GV Common Misconseption #3 10-25-26 - God's View, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1677,
+     "airDate": "2026-12-03",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/4fd1ff0f-6c03-4101-8534-0880c7f9327b",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/4fd1ff0f-6c03-4101-8534-0880c7f9327b/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/4fd1ff0f-6c03-4101-8534-0880c7f9327b/thumbnail.jpg"
+    },
+    {
+     "id": "9da0a1d4-6a8e-44f8-9cde-1e3f0f4d7c23",
+     "title": "God's View - December 3, 2026",
+     "description": "God's View - December 3, 2026 - God's View, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1675,
+     "airDate": "2026-12-03",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/9da0a1d4-6a8e-44f8-9cde-1e3f0f4d7c23",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/9da0a1d4-6a8e-44f8-9cde-1e3f0f4d7c23/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/9da0a1d4-6a8e-44f8-9cde-1e3f0f4d7c23/thumbnail.jpg"
+    },
+    {
+     "id": "82f74142-77fd-4a3a-88b8-ff4d269095db",
+     "title": "GV Charles Scaggs #2 10-24-26",
+     "description": "GV Charles Scaggs #2 10-24-26 - God's View, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1681,
+     "airDate": "2026-12-03",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/82f74142-77fd-4a3a-88b8-ff4d269095db",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/82f74142-77fd-4a3a-88b8-ff4d269095db/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/82f74142-77fd-4a3a-88b8-ff4d269095db/thumbnail.jpg"
     }
    ]
   },
@@ -499,6 +554,17 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/109bf5c2-3494-4b5e-9d1e-ba5819c0c11d",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/109bf5c2-3494-4b5e-9d1e-ba5819c0c11d/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/109bf5c2-3494-4b5e-9d1e-ba5819c0c11d/thumbnail.jpg"
+    },
+    {
+     "id": "c71153b9-b139-4f52-8ec0-c2be9bc71710",
+     "title": "Gospel Truth with Andrew Wommack - December 4, 2026",
+     "description": "Gospel Truth with Andrew Wommack - December 4, 2026 - Gospel Truth with Andrew Wommack, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2026-12-04",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/c71153b9-b139-4f52-8ec0-c2be9bc71710",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/c71153b9-b139-4f52-8ec0-c2be9bc71710/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/c71153b9-b139-4f52-8ec0-c2be9bc71710/thumbnail.jpg"
     }
    ]
   },
@@ -946,6 +1012,17 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/c784ddf2-61cf-4836-9df9-39e633e89326",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/c784ddf2-61cf-4836-9df9-39e633e89326/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/c784ddf2-61cf-4836-9df9-39e633e89326/thumbnail.jpg"
+    },
+    {
+     "id": "c7b437bd-cb5f-4a1b-b03b-b44323d7c0b4",
+     "title": "Miracle Word Today with Marilyn Hickey - December 4, 2026",
+     "description": "Miracle Word Today with Marilyn Hickey - December 4, 2026 - Miracle Word Today with Marilyn Hickey, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2026-12-04",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/c7b437bd-cb5f-4a1b-b03b-b44323d7c0b4",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/c7b437bd-cb5f-4a1b-b03b-b44323d7c0b4/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/c7b437bd-cb5f-4a1b-b03b-b44323d7c0b4/thumbnail.jpg"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:27:37",
+ "updated": "2026-12-30T07:17:18",
  "shows": [
   {
    "name": "Concepts of Faith with Charles Capps",
@@ -19,6 +19,49 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/21073f58-8a24-4358-9b5c-0b13007fe781",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/21073f58-8a24-4358-9b5c-0b13007fe781/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/21073f58-8a24-4358-9b5c-0b13007fe781/thumbnail.jpg"
+    },
+    {
+     "id": "e0fa2421-fa05-4e45-9125-f989b6629a3f",
+     "title": "Concepts of Faith with Charles Capps - December 22, 2026",
+     "description": "Concepts of Faith with Charles Capps - December 22, 2026 - Concepts of Faith with Charles Capps, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1710,
+     "airDate": "2026-12-22",
+     "firstAired": "2026-12-22 10:00",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/e0fa2421-fa05-4e45-9125-f989b6629a3f",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/e0fa2421-fa05-4e45-9125-f989b6629a3f/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/e0fa2421-fa05-4e45-9125-f989b6629a3f/thumbnail.jpg"
+    },
+    {
+     "id": "90122603-8132-4083-934e-73ce91f1d56e",
+     "title": "Concepts of Faith with Charles Capps - December 15, 2026",
+     "description": "Concepts of Faith with Charles Capps - December 15, 2026 - Concepts of Faith with Charles Capps, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1710,
+     "airDate": "2026-12-15",
+     "firstAired": "2026-12-15 10:00",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/90122603-8132-4083-934e-73ce91f1d56e",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/90122603-8132-4083-934e-73ce91f1d56e/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/90122603-8132-4083-934e-73ce91f1d56e/thumbnail.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Faith & Law",
+   "categories": [
+    "All Shows",
+    "News & Culture",
+    "Recent Episodes"
+   ],
+   "episodes": [
+    {
+     "id": "2173b1cb-d567-43e7-96ae-8785d03ca53f",
+     "title": "Faith & Law - December 13, 2026",
+     "description": "Faith & Law - December 13, 2026 - Faith & Law, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1711,
+     "airDate": "2026-12-13",
+     "firstAired": "2026-12-13 17:30",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/2173b1cb-d567-43e7-96ae-8785d03ca53f",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/2173b1cb-d567-43e7-96ae-8785d03ca53f/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/2173b1cb-d567-43e7-96ae-8785d03ca53f/thumbnail.jpg"
     }
    ]
   },
@@ -39,6 +82,28 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/bbe2db1d-1658-4013-88d7-8332549c8df0",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/bbe2db1d-1658-4013-88d7-8332549c8df0/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/bbe2db1d-1658-4013-88d7-8332549c8df0/thumbnail.jpg"
+    },
+    {
+     "id": "3a16a56a-2ee2-4287-bc58-dd3b6d32e28d",
+     "title": "Glory Road TV with Dr. Candice Smithyman - December 21, 2026",
+     "description": "Glory Road TV with Dr. Candice Smithyman - December 21, 2026 - Glory Road TV with Dr. Candice Smithyman, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2026-12-21",
+     "firstAired": "2026-12-21 17:30",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/3a16a56a-2ee2-4287-bc58-dd3b6d32e28d",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/3a16a56a-2ee2-4287-bc58-dd3b6d32e28d/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/3a16a56a-2ee2-4287-bc58-dd3b6d32e28d/thumbnail.jpg"
+    },
+    {
+     "id": "aecbbd1b-41f5-4970-ba28-642d66a410d9",
+     "title": "Glory Road TV with Dr. Candice Smithyman - December 14, 2026",
+     "description": "Glory Road TV with Dr. Candice Smithyman - December 14, 2026 - Glory Road TV with Dr. Candice Smithyman, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1710,
+     "airDate": "2026-12-14",
+     "firstAired": "2026-12-14 17:30",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/aecbbd1b-41f5-4970-ba28-642d66a410d9",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/aecbbd1b-41f5-4970-ba28-642d66a410d9/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/aecbbd1b-41f5-4970-ba28-642d66a410d9/thumbnail.jpg"
     }
    ]
   },
@@ -60,6 +125,28 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/7df3eacf-2a33-4fac-8b67-7ce96c19ff6c",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/7df3eacf-2a33-4fac-8b67-7ce96c19ff6c/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/7df3eacf-2a33-4fac-8b67-7ce96c19ff6c/thumbnail.jpg"
+    },
+    {
+     "id": "baf61685-e131-48df-bf5f-50ec44b1e10e",
+     "title": "Christmas Cooking Special v13 (table ending)",
+     "description": "Christmas Cooking Special v13 (table ending) - God's View, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1710,
+     "airDate": "2026-12-22",
+     "firstAired": "2026-12-22 19:00",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/baf61685-e131-48df-bf5f-50ec44b1e10e",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/baf61685-e131-48df-bf5f-50ec44b1e10e/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/baf61685-e131-48df-bf5f-50ec44b1e10e/thumbnail.jpg"
+    },
+    {
+     "id": "530f65f4-a467-4806-8180-cc9f976a3dfb",
+     "title": "God's View - December 15, 2026",
+     "description": "God's View - December 15, 2026 - God's View, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1710,
+     "airDate": "2026-12-15",
+     "firstAired": "2026-12-15 19:00",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/530f65f4-a467-4806-8180-cc9f976a3dfb",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/530f65f4-a467-4806-8180-cc9f976a3dfb/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/530f65f4-a467-4806-8180-cc9f976a3dfb/thumbnail.jpg"
     }
    ]
   },
@@ -148,6 +235,116 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/722cf2df-41ec-4063-bc6f-0c24b24ad005",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/722cf2df-41ec-4063-bc6f-0c24b24ad005/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/722cf2df-41ec-4063-bc6f-0c24b24ad005/thumbnail.jpg"
+    },
+    {
+     "id": "d2c248ca-4b7f-4fd0-a563-dc118aae1794",
+     "title": "Gospel Truth with Andrew Wommack - December 23, 2026",
+     "description": "Gospel Truth with Andrew Wommack - December 23, 2026 - Gospel Truth with Andrew Wommack, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2026-12-23",
+     "firstAired": "2026-12-23 09:00",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/d2c248ca-4b7f-4fd0-a563-dc118aae1794",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/d2c248ca-4b7f-4fd0-a563-dc118aae1794/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/d2c248ca-4b7f-4fd0-a563-dc118aae1794/thumbnail.jpg"
+    },
+    {
+     "id": "42ee86a0-9b37-48b2-bc8b-9f359ee227f1",
+     "title": "Gospel Truth with Andrew Wommack - December 22, 2026",
+     "description": "Gospel Truth with Andrew Wommack - December 22, 2026 - Gospel Truth with Andrew Wommack, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2026-12-22",
+     "firstAired": "2026-12-22 09:00",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/42ee86a0-9b37-48b2-bc8b-9f359ee227f1",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/42ee86a0-9b37-48b2-bc8b-9f359ee227f1/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/42ee86a0-9b37-48b2-bc8b-9f359ee227f1/thumbnail.jpg"
+    },
+    {
+     "id": "e6b4e258-3094-4508-b446-e9daf1463010",
+     "title": "Gospel Truth with Andrew Wommack - December 21, 2026",
+     "description": "Gospel Truth with Andrew Wommack - December 21, 2026 - Gospel Truth with Andrew Wommack, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2026-12-21",
+     "firstAired": "2026-12-21 09:00",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/e6b4e258-3094-4508-b446-e9daf1463010",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/e6b4e258-3094-4508-b446-e9daf1463010/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/e6b4e258-3094-4508-b446-e9daf1463010/thumbnail.jpg"
+    },
+    {
+     "id": "c3612251-da70-4ac8-b82d-2e80862a5e5c",
+     "title": "Gospel Truth with Andrew Wommack - December 18, 2026",
+     "description": "Gospel Truth with Andrew Wommack - December 18, 2026 - Gospel Truth with Andrew Wommack, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2026-12-18",
+     "firstAired": "2026-12-18 09:00",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/c3612251-da70-4ac8-b82d-2e80862a5e5c",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/c3612251-da70-4ac8-b82d-2e80862a5e5c/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/c3612251-da70-4ac8-b82d-2e80862a5e5c/thumbnail.jpg"
+    },
+    {
+     "id": "2458f91e-4570-4984-ba7e-3d56f155613c",
+     "title": "Gospel Truth with Andrew Wommack - December 17, 2026",
+     "description": "Gospel Truth with Andrew Wommack - December 17, 2026 - Gospel Truth with Andrew Wommack, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2026-12-17",
+     "firstAired": "2026-12-17 09:00",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/2458f91e-4570-4984-ba7e-3d56f155613c",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/2458f91e-4570-4984-ba7e-3d56f155613c/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/2458f91e-4570-4984-ba7e-3d56f155613c/thumbnail.jpg"
+    },
+    {
+     "id": "45b30393-2877-4be5-a669-bae9d08dc55e",
+     "title": "Gospel Truth with Andrew Wommack - December 16, 2026",
+     "description": "Gospel Truth with Andrew Wommack - December 16, 2026 - Gospel Truth with Andrew Wommack, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2026-12-16",
+     "firstAired": "2026-12-16 09:00",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/45b30393-2877-4be5-a669-bae9d08dc55e",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/45b30393-2877-4be5-a669-bae9d08dc55e/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/45b30393-2877-4be5-a669-bae9d08dc55e/thumbnail.jpg"
+    },
+    {
+     "id": "39b80c21-f841-4cb3-9011-eb58dede8039",
+     "title": "Gospel Truth with Andrew Wommack - December 15, 2026",
+     "description": "Gospel Truth with Andrew Wommack - December 15, 2026 - Gospel Truth with Andrew Wommack, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2026-12-15",
+     "firstAired": "2026-12-15 09:00",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/39b80c21-f841-4cb3-9011-eb58dede8039",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/39b80c21-f841-4cb3-9011-eb58dede8039/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/39b80c21-f841-4cb3-9011-eb58dede8039/thumbnail.jpg"
+    },
+    {
+     "id": "0dd8b306-2126-4494-82bb-e875e05af9a1",
+     "title": "Gospel Truth with Andrew Wommack - December 14, 2026",
+     "description": "Gospel Truth with Andrew Wommack - December 14, 2026 - Gospel Truth with Andrew Wommack, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2026-12-14",
+     "firstAired": "2026-12-14 09:00",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/0dd8b306-2126-4494-82bb-e875e05af9a1",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/0dd8b306-2126-4494-82bb-e875e05af9a1/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/0dd8b306-2126-4494-82bb-e875e05af9a1/thumbnail.jpg"
+    },
+    {
+     "id": "ad4f40b8-7621-4f2d-b122-9819653a1504",
+     "title": "Gospel Truth with Andrew Wommack - December 10, 2026",
+     "description": "Gospel Truth with Andrew Wommack - December 10, 2026 - Gospel Truth with Andrew Wommack, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2026-12-10",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/ad4f40b8-7621-4f2d-b122-9819653a1504",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/ad4f40b8-7621-4f2d-b122-9819653a1504/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/ad4f40b8-7621-4f2d-b122-9819653a1504/thumbnail.jpg"
+    },
+    {
+     "id": "4726ff9e-ced6-4336-90cd-b3f8bdbca26d",
+     "title": "Gospel Truth with Andrew Wommack - December 9, 2026",
+     "description": "Gospel Truth with Andrew Wommack - December 9, 2026 - Gospel Truth with Andrew Wommack, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2026-12-09",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/4726ff9e-ced6-4336-90cd-b3f8bdbca26d",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/4726ff9e-ced6-4336-90cd-b3f8bdbca26d/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/4726ff9e-ced6-4336-90cd-b3f8bdbca26d/thumbnail.jpg"
     }
    ]
   },
@@ -310,6 +507,39 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/41b5b68a-6c76-4a60-859b-e53f233904ba",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/41b5b68a-6c76-4a60-859b-e53f233904ba/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/41b5b68a-6c76-4a60-859b-e53f233904ba/thumbnail.jpg"
+    },
+    {
+     "id": "fdb201d6-2596-4943-b183-9805139113eb",
+     "title": "Faithfulness - A servants heart - Part 1",
+     "description": "Faithfulness - A servants heart - Part 1 - Life in Christ with Pastor Joe Spence, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1713,
+     "airDate": "2026-12-21",
+     "firstAired": "2026-12-21 16:30",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/fdb201d6-2596-4943-b183-9805139113eb",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/fdb201d6-2596-4943-b183-9805139113eb/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/fdb201d6-2596-4943-b183-9805139113eb/thumbnail.jpg"
+    },
+    {
+     "id": "420da4dd-1952-4a36-b485-02d043f22b7e",
+     "title": "Understanding Faithfulness - Part 1",
+     "description": "Understanding Faithfulness - Part 1 - Life in Christ with Pastor Joe Spence, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1712,
+     "airDate": "2026-12-20",
+     "firstAired": "2026-12-20 18:30",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/420da4dd-1952-4a36-b485-02d043f22b7e",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/420da4dd-1952-4a36-b485-02d043f22b7e/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/420da4dd-1952-4a36-b485-02d043f22b7e/thumbnail.jpg"
+    },
+    {
+     "id": "acb7b57e-21b0-4b0b-bbb7-8129ed875d53",
+     "title": "Empowered by the spirit - Part 2",
+     "description": "Empowered by the spirit - Part 2 - Life in Christ with Pastor Joe Spence, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1712,
+     "airDate": "2026-12-13",
+     "firstAired": "2026-12-13 18:30",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/acb7b57e-21b0-4b0b-bbb7-8129ed875d53",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/acb7b57e-21b0-4b0b-bbb7-8129ed875d53/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/acb7b57e-21b0-4b0b-bbb7-8129ed875d53/thumbnail.jpg"
     }
    ]
   },
@@ -332,6 +562,28 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/40efc4c0-5323-43ff-b2f8-6c75af696a93",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/40efc4c0-5323-43ff-b2f8-6c75af696a93/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/40efc4c0-5323-43ff-b2f8-6c75af696a93/thumbnail.jpg"
+    },
+    {
+     "id": "24982a67-10d4-46c7-873d-dd709e8bd752",
+     "title": "Manna-Fest with Perry Stone - December 21, 2026",
+     "description": "Manna-Fest with Perry Stone - December 21, 2026 - Manna-Fest with Perry Stone, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2026-12-21",
+     "firstAired": "2026-12-21 11:00",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/24982a67-10d4-46c7-873d-dd709e8bd752",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/24982a67-10d4-46c7-873d-dd709e8bd752/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/24982a67-10d4-46c7-873d-dd709e8bd752/thumbnail.jpg"
+    },
+    {
+     "id": "d874859d-87b4-4449-9a49-bd237f2c2302",
+     "title": "Manna-Fest with Perry Stone - December 14, 2026",
+     "description": "Manna-Fest with Perry Stone - December 14, 2026 - Manna-Fest with Perry Stone, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2026-12-14",
+     "firstAired": "2026-12-14 11:00",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/d874859d-87b4-4449-9a49-bd237f2c2302",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/d874859d-87b4-4449-9a49-bd237f2c2302/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/d874859d-87b4-4449-9a49-bd237f2c2302/thumbnail.jpg"
     }
    ]
   },
@@ -343,6 +595,17 @@
     "Recent Episodes"
    ],
    "episodes": [
+    {
+     "id": "5223ccf4-0e5e-41b6-b901-89125a83187a",
+     "title": "Miracle Word Today with Marilyn Hickey - December 30, 2026",
+     "description": "Miracle Word Today with Marilyn Hickey - December 30, 2026 - Miracle Word Today with Marilyn Hickey, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1710,
+     "airDate": "2026-12-30",
+     "firstAired": "2026-12-30 07:00",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/5223ccf4-0e5e-41b6-b901-89125a83187a",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/5223ccf4-0e5e-41b6-b901-89125a83187a/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/5223ccf4-0e5e-41b6-b901-89125a83187a/thumbnail.jpg"
+    },
     {
      "id": "89784f6a-59e9-4dd9-8696-912b5d45ffc0",
      "title": "Miracle Word Today with Marilyn Hickey - December 29, 2026",
@@ -386,6 +649,116 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/cb0add6b-a250-4c3b-b6a3-0cf031b78cba",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/cb0add6b-a250-4c3b-b6a3-0cf031b78cba/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/cb0add6b-a250-4c3b-b6a3-0cf031b78cba/thumbnail.jpg"
+    },
+    {
+     "id": "c77fc773-2a96-4ea7-b64f-4f8f205187ae",
+     "title": "Miracle Word Today with Marilyn Hickey - December 23, 2026",
+     "description": "Miracle Word Today with Marilyn Hickey - December 23, 2026 - Miracle Word Today with Marilyn Hickey, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2026-12-23",
+     "firstAired": "2026-12-23 07:00",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/c77fc773-2a96-4ea7-b64f-4f8f205187ae",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/c77fc773-2a96-4ea7-b64f-4f8f205187ae/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/c77fc773-2a96-4ea7-b64f-4f8f205187ae/thumbnail.jpg"
+    },
+    {
+     "id": "de06ba8f-b94e-4bc6-8646-09cae8a0a94b",
+     "title": "Miracle Word Today with Marilyn Hickey - December 22, 2026",
+     "description": "Miracle Word Today with Marilyn Hickey - December 22, 2026 - Miracle Word Today with Marilyn Hickey, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2026-12-22",
+     "firstAired": "2026-12-22 07:00",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/de06ba8f-b94e-4bc6-8646-09cae8a0a94b",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/de06ba8f-b94e-4bc6-8646-09cae8a0a94b/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/de06ba8f-b94e-4bc6-8646-09cae8a0a94b/thumbnail.jpg"
+    },
+    {
+     "id": "08ad5c55-dc39-4ea3-925e-fa41aeb27cae",
+     "title": "Miracle Word Today with Marilyn Hickey - December 21, 2026",
+     "description": "Miracle Word Today with Marilyn Hickey - December 21, 2026 - Miracle Word Today with Marilyn Hickey, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2026-12-21",
+     "firstAired": "2026-12-21 07:00",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/08ad5c55-dc39-4ea3-925e-fa41aeb27cae",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/08ad5c55-dc39-4ea3-925e-fa41aeb27cae/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/08ad5c55-dc39-4ea3-925e-fa41aeb27cae/thumbnail.jpg"
+    },
+    {
+     "id": "d6100d83-2993-482c-b620-0bdfa128d5a0",
+     "title": "Miracle Word Today with Marilyn Hickey - December 18, 2026",
+     "description": "Miracle Word Today with Marilyn Hickey - December 18, 2026 - Miracle Word Today with Marilyn Hickey, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1710,
+     "airDate": "2026-12-18",
+     "firstAired": "2026-12-18 07:00",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/d6100d83-2993-482c-b620-0bdfa128d5a0",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/d6100d83-2993-482c-b620-0bdfa128d5a0/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/d6100d83-2993-482c-b620-0bdfa128d5a0/thumbnail.jpg"
+    },
+    {
+     "id": "589b0780-4985-4efe-bda7-871dac2001a0",
+     "title": "Miracle Word Today with Marilyn Hickey - December 17, 2026",
+     "description": "Miracle Word Today with Marilyn Hickey - December 17, 2026 - Miracle Word Today with Marilyn Hickey, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2026-12-17",
+     "firstAired": "2026-12-17 07:00",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/589b0780-4985-4efe-bda7-871dac2001a0",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/589b0780-4985-4efe-bda7-871dac2001a0/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/589b0780-4985-4efe-bda7-871dac2001a0/thumbnail.jpg"
+    },
+    {
+     "id": "32f7b7e7-e8b6-45b6-ac88-984426e4dd94",
+     "title": "Miracle Word Today with Marilyn Hickey - December 16, 2026",
+     "description": "Miracle Word Today with Marilyn Hickey - December 16, 2026 - Miracle Word Today with Marilyn Hickey, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2026-12-16",
+     "firstAired": "2026-12-16 07:00",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/32f7b7e7-e8b6-45b6-ac88-984426e4dd94",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/32f7b7e7-e8b6-45b6-ac88-984426e4dd94/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/32f7b7e7-e8b6-45b6-ac88-984426e4dd94/thumbnail.jpg"
+    },
+    {
+     "id": "469134c9-d446-4fc1-9215-5942169a53ab",
+     "title": "Miracle Word Today with Marilyn Hickey - December 15, 2026",
+     "description": "Miracle Word Today with Marilyn Hickey - December 15, 2026 - Miracle Word Today with Marilyn Hickey, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2026-12-15",
+     "firstAired": "2026-12-15 07:00",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/469134c9-d446-4fc1-9215-5942169a53ab",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/469134c9-d446-4fc1-9215-5942169a53ab/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/469134c9-d446-4fc1-9215-5942169a53ab/thumbnail.jpg"
+    },
+    {
+     "id": "d3e66a62-e541-47bb-8821-b3795878bde4",
+     "title": "Miracle Word Today with Marilyn Hickey - December 14, 2026",
+     "description": "Miracle Word Today with Marilyn Hickey - December 14, 2026 - Miracle Word Today with Marilyn Hickey, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1710,
+     "airDate": "2026-12-14",
+     "firstAired": "2026-12-14 07:00",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/d3e66a62-e541-47bb-8821-b3795878bde4",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/d3e66a62-e541-47bb-8821-b3795878bde4/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/d3e66a62-e541-47bb-8821-b3795878bde4/thumbnail.jpg"
+    },
+    {
+     "id": "efc53bb4-60ef-4a37-bd62-872598996077",
+     "title": "Miracle Word Today with Marilyn Hickey - December 11, 2026",
+     "description": "Miracle Word Today with Marilyn Hickey - December 11, 2026 - Miracle Word Today with Marilyn Hickey, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2026-12-11",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/efc53bb4-60ef-4a37-bd62-872598996077",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/efc53bb4-60ef-4a37-bd62-872598996077/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/efc53bb4-60ef-4a37-bd62-872598996077/thumbnail.jpg"
+    },
+    {
+     "id": "844c0d47-32f0-4470-9906-6636588ccb94",
+     "title": "Miracle Word Today with Marilyn Hickey - December 10, 2026",
+     "description": "Miracle Word Today with Marilyn Hickey - December 10, 2026 - Miracle Word Today with Marilyn Hickey, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2026-12-10",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/844c0d47-32f0-4470-9906-6636588ccb94",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/844c0d47-32f0-4470-9906-6636588ccb94/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/844c0d47-32f0-4470-9906-6636588ccb94/thumbnail.jpg"
     }
    ]
   },
@@ -399,6 +772,347 @@
    ],
    "episodes": [
     {
+     "id": "bbb5d8eb-6305-4819-a107-80ccb0b45a08",
+     "title": "Episode 35 - Cameron Shaffer",
+     "description": "Episode 35 - Cameron Shaffer - The James Epperly Show, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1710,
+     "airDate": "2026-12-17",
+     "firstAired": "2026-12-17 14:00",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/bbb5d8eb-6305-4819-a107-80ccb0b45a08",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/bbb5d8eb-6305-4819-a107-80ccb0b45a08/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/bbb5d8eb-6305-4819-a107-80ccb0b45a08/thumbnail.jpg"
+    },
+    {
+     "id": "352408fc-3f40-4c41-9fa4-80675932d35c",
+     "title": "Episode 37 - Sean Feucht",
+     "description": "Episode 37 - Sean Feucht - The James Epperly Show, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1710,
+     "airDate": "2026-12-13",
+     "firstAired": "2026-12-13 13:30",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/352408fc-3f40-4c41-9fa4-80675932d35c",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/352408fc-3f40-4c41-9fa4-80675932d35c/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/352408fc-3f40-4c41-9fa4-80675932d35c/thumbnail.jpg"
+    },
+    {
+     "id": "2ed45014-e8ec-4b2b-9db9-e8414b167042",
+     "title": "Episode 14 - Mondo Gonzales",
+     "description": "Episode 14 - Mondo Gonzales - The James Epperly Show, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2026-11-26",
+     "firstAired": "2026-11-26 14:00",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/2ed45014-e8ec-4b2b-9db9-e8414b167042",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/2ed45014-e8ec-4b2b-9db9-e8414b167042/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/2ed45014-e8ec-4b2b-9db9-e8414b167042/thumbnail.jpg"
+    },
+    {
+     "id": "4cab6b29-f107-4b7b-b7ac-033b052f6eb5",
+     "title": "Episode 16 - Kelly K",
+     "description": "Episode 16 - Kelly K - The James Epperly Show, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1692,
+     "airDate": "2026-11-21",
+     "firstAired": "2026-11-21 16:00",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/4cab6b29-f107-4b7b-b7ac-033b052f6eb5",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/4cab6b29-f107-4b7b-b7ac-033b052f6eb5/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/4cab6b29-f107-4b7b-b7ac-033b052f6eb5/thumbnail.jpg"
+    },
+    {
+     "id": "dd9b8bd9-89b3-4dd3-a4b7-c3718245cdc7",
+     "title": "Episode 15 - Don Colbert",
+     "description": "Episode 15 - Don Colbert - The James Epperly Show, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2026-11-20",
+     "firstAired": "2026-11-20 10:30",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/dd9b8bd9-89b3-4dd3-a4b7-c3718245cdc7",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/dd9b8bd9-89b3-4dd3-a4b7-c3718245cdc7/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/dd9b8bd9-89b3-4dd3-a4b7-c3718245cdc7/thumbnail.jpg"
+    },
+    {
+     "id": "74776fdf-41aa-4195-ae63-0e04930c615d",
+     "title": "Episode 36 - Candice Smithyman",
+     "description": "Episode 36 - Candice Smithyman - The James Epperly Show, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1723,
+     "airDate": "2026-11-18",
+     "firstAired": "2026-11-18 10:30",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/74776fdf-41aa-4195-ae63-0e04930c615d",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/74776fdf-41aa-4195-ae63-0e04930c615d/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/74776fdf-41aa-4195-ae63-0e04930c615d/thumbnail.jpg"
+    },
+    {
+     "id": "f6b854c4-dcaf-46e1-a25a-545dfe4b1c46",
+     "title": "Episode 26 - Meshali Mitchell",
+     "description": "Episode 26 - Meshali Mitchell - The James Epperly Show, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2026-11-02",
+     "firstAired": "2026-11-02 10:30",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/f6b854c4-dcaf-46e1-a25a-545dfe4b1c46",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/f6b854c4-dcaf-46e1-a25a-545dfe4b1c46/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/f6b854c4-dcaf-46e1-a25a-545dfe4b1c46/thumbnail.jpg"
+    },
+    {
+     "id": "7147a6bf-8991-4889-b71e-e3b3297e39fe",
+     "title": "Episode 32 - Alexander Pagani",
+     "description": "Episode 32 - Alexander Pagani - The James Epperly Show, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 3311,
+     "airDate": "2026-09-28",
+     "firstAired": "2026-09-28 10:30",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/7147a6bf-8991-4889-b71e-e3b3297e39fe",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/7147a6bf-8991-4889-b71e-e3b3297e39fe/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/7147a6bf-8991-4889-b71e-e3b3297e39fe/thumbnail.jpg"
+    },
+    {
+     "id": "918e4aad-d0c6-4d32-b6cf-efce3179d7f8",
+     "title": "Episode 34 - Jonathan Miller",
+     "description": "Episode 34 - Jonathan Miller - The James Epperly Show, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1700,
+     "airDate": "2026-09-10",
+     "firstAired": "2026-09-10 12:00",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/918e4aad-d0c6-4d32-b6cf-efce3179d7f8",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/918e4aad-d0c6-4d32-b6cf-efce3179d7f8/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/918e4aad-d0c6-4d32-b6cf-efce3179d7f8/thumbnail.jpg"
+    },
+    {
+     "id": "a3b46a73-5bd1-4022-9eda-280e0b42ecad",
+     "title": "Episode 31 - Kenza Haddock",
+     "description": "Episode 31 - Kenza Haddock - The James Epperly Show, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1695,
+     "airDate": "2025-12-11",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/a3b46a73-5bd1-4022-9eda-280e0b42ecad",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/a3b46a73-5bd1-4022-9eda-280e0b42ecad/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/a3b46a73-5bd1-4022-9eda-280e0b42ecad/thumbnail.jpg"
+    },
+    {
+     "id": "b6e27231-9872-4dc4-810a-8df03a49e561",
+     "title": "Episode 33 - Daniel Kolenda",
+     "description": "Episode 33 - Daniel Kolenda - The James Epperly Show, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1675,
+     "airDate": "2025-09-24",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/b6e27231-9872-4dc4-810a-8df03a49e561",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/b6e27231-9872-4dc4-810a-8df03a49e561/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/b6e27231-9872-4dc4-810a-8df03a49e561/thumbnail.jpg"
+    },
+    {
+     "id": "e4dbdbb7-629c-477b-87a3-97f1ee139a11",
+     "title": "Episode 28 - Chris Garcia",
+     "description": "Episode 28 - Chris Garcia - The James Epperly Show, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2025-05-05",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/e4dbdbb7-629c-477b-87a3-97f1ee139a11",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/e4dbdbb7-629c-477b-87a3-97f1ee139a11/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/e4dbdbb7-629c-477b-87a3-97f1ee139a11/thumbnail.jpg"
+    },
+    {
+     "id": "0858e32a-a6af-497c-8c49-dc37850f3d64",
+     "title": "Episode 27 - Larry Huch",
+     "description": "Episode 27 - Larry Huch - The James Epperly Show, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1696,
+     "airDate": "2025-04-28",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/0858e32a-a6af-497c-8c49-dc37850f3d64",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/0858e32a-a6af-497c-8c49-dc37850f3d64/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/0858e32a-a6af-497c-8c49-dc37850f3d64/thumbnail.jpg"
+    },
+    {
+     "id": "02aaa9b9-2a61-4435-b745-7abd8dc9b339",
+     "title": "Episode 25 - Larry Huch",
+     "description": "Episode 25 - Larry Huch - The James Epperly Show, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2025-04-14",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/02aaa9b9-2a61-4435-b745-7abd8dc9b339",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/02aaa9b9-2a61-4435-b745-7abd8dc9b339/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/02aaa9b9-2a61-4435-b745-7abd8dc9b339/thumbnail.jpg"
+    },
+    {
+     "id": "dade425b-5c5d-4ca3-a9e6-59009384ec94",
+     "title": "Episode 23 - Dayne Kamela",
+     "description": "Episode 23 - Dayne Kamela - The James Epperly Show, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2025-03-31",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/dade425b-5c5d-4ca3-a9e6-59009384ec94",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/dade425b-5c5d-4ca3-a9e6-59009384ec94/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/dade425b-5c5d-4ca3-a9e6-59009384ec94/thumbnail.jpg"
+    },
+    {
+     "id": "d6d5d90d-5fbd-48d1-8d4a-9556a54fbf82",
+     "title": "Episode 22 - Kyle Winkler",
+     "description": "Episode 22 - Kyle Winkler - The James Epperly Show, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2025-03-24",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/d6d5d90d-5fbd-48d1-8d4a-9556a54fbf82",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/d6d5d90d-5fbd-48d1-8d4a-9556a54fbf82/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/d6d5d90d-5fbd-48d1-8d4a-9556a54fbf82/thumbnail.jpg"
+    },
+    {
+     "id": "3a1a236c-4a5c-4251-b455-ae864c36c1ea",
+     "title": "Episode 21 - Julie Hedenborg",
+     "description": "Episode 21 - Julie Hedenborg - The James Epperly Show, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2025-03-17",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/3a1a236c-4a5c-4251-b455-ae864c36c1ea",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/3a1a236c-4a5c-4251-b455-ae864c36c1ea/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/3a1a236c-4a5c-4251-b455-ae864c36c1ea/thumbnail.jpg"
+    },
+    {
+     "id": "a066e711-daba-493e-b265-07a7dd8a7ce8",
+     "title": "Episode 20 - Terry Smith",
+     "description": "Episode 20 - Terry Smith - The James Epperly Show, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2025-03-10",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/a066e711-daba-493e-b265-07a7dd8a7ce8",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/a066e711-daba-493e-b265-07a7dd8a7ce8/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/a066e711-daba-493e-b265-07a7dd8a7ce8/thumbnail.jpg"
+    },
+    {
+     "id": "910d1f14-f7a8-4e66-ae74-5b84b096aa90",
+     "title": "Episode 18 - Todd Mullins",
+     "description": "Episode 18 - Todd Mullins - The James Epperly Show, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2025-03-03",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/910d1f14-f7a8-4e66-ae74-5b84b096aa90",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/910d1f14-f7a8-4e66-ae74-5b84b096aa90/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/910d1f14-f7a8-4e66-ae74-5b84b096aa90/thumbnail.jpg"
+    },
+    {
+     "id": "d30b7c7b-fae4-473b-9599-69360b70972b",
+     "title": "Episode 13 - Christmas",
+     "description": "Episode 13 - Christmas - The James Epperly Show, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2024-12-23",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/d30b7c7b-fae4-473b-9599-69360b70972b",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/d30b7c7b-fae4-473b-9599-69360b70972b/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/d30b7c7b-fae4-473b-9599-69360b70972b/thumbnail.jpg"
+    },
+    {
+     "id": "9f3e24c5-ee55-4fa2-9f51-a61aa32e0498",
+     "title": "Episode 12",
+     "description": "Episode 12 - The James Epperly Show, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2024-12-16",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/9f3e24c5-ee55-4fa2-9f51-a61aa32e0498",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/9f3e24c5-ee55-4fa2-9f51-a61aa32e0498/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/9f3e24c5-ee55-4fa2-9f51-a61aa32e0498/thumbnail.jpg"
+    },
+    {
+     "id": "85d48cab-8124-46cd-bdd5-3585d7630fe7",
+     "title": "Episode 11",
+     "description": "Episode 11 - The James Epperly Show, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1699,
+     "airDate": "2024-12-09",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/85d48cab-8124-46cd-bdd5-3585d7630fe7",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/85d48cab-8124-46cd-bdd5-3585d7630fe7/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/85d48cab-8124-46cd-bdd5-3585d7630fe7/thumbnail.jpg"
+    },
+    {
+     "id": "e21e9bc2-7b8e-41d8-9a04-e3873db58195",
+     "title": "Episode 10",
+     "description": "Episode 10 - The James Epperly Show, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2024-12-02",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/e21e9bc2-7b8e-41d8-9a04-e3873db58195",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/e21e9bc2-7b8e-41d8-9a04-e3873db58195/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/e21e9bc2-7b8e-41d8-9a04-e3873db58195/thumbnail.jpg"
+    },
+    {
+     "id": "9b9312cb-3d2b-461b-a79f-2c8b204e0e88",
+     "title": "Episode 9",
+     "description": "Episode 9 - The James Epperly Show, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2024-11-25",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/9b9312cb-3d2b-461b-a79f-2c8b204e0e88",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/9b9312cb-3d2b-461b-a79f-2c8b204e0e88/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/9b9312cb-3d2b-461b-a79f-2c8b204e0e88/thumbnail.jpg"
+    },
+    {
+     "id": "b0aa2430-5f7f-4813-9d20-457f70c08930",
+     "title": "Episode 8",
+     "description": "Episode 8 - The James Epperly Show, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2024-11-18",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/b0aa2430-5f7f-4813-9d20-457f70c08930",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/b0aa2430-5f7f-4813-9d20-457f70c08930/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/b0aa2430-5f7f-4813-9d20-457f70c08930/thumbnail.jpg"
+    },
+    {
+     "id": "5c3459f7-f23a-41d3-bae5-fe0b0e93e9be",
+     "title": "Episode 7",
+     "description": "Episode 7 - The James Epperly Show, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2024-11-11",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/5c3459f7-f23a-41d3-bae5-fe0b0e93e9be",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/5c3459f7-f23a-41d3-bae5-fe0b0e93e9be/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/5c3459f7-f23a-41d3-bae5-fe0b0e93e9be/thumbnail.jpg"
+    },
+    {
+     "id": "85a8b68c-13a1-4530-9918-529d6ca5cac7",
+     "title": "Episode 6",
+     "description": "Episode 6 - The James Epperly Show, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2024-11-04",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/85a8b68c-13a1-4530-9918-529d6ca5cac7",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/85a8b68c-13a1-4530-9918-529d6ca5cac7/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/85a8b68c-13a1-4530-9918-529d6ca5cac7/thumbnail.jpg"
+    },
+    {
+     "id": "bb39b8cc-3014-45ab-9191-9efc6595b581",
+     "title": "Episode 5",
+     "description": "Episode 5 - The James Epperly Show, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2024-10-28",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/bb39b8cc-3014-45ab-9191-9efc6595b581",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/bb39b8cc-3014-45ab-9191-9efc6595b581/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/bb39b8cc-3014-45ab-9191-9efc6595b581/thumbnail.jpg"
+    },
+    {
+     "id": "10420a75-350f-4e6a-bd66-43041237c6f1",
+     "title": "Episode 4",
+     "description": "Episode 4 - The James Epperly Show, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1707,
+     "airDate": "2024-10-21",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/10420a75-350f-4e6a-bd66-43041237c6f1",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/10420a75-350f-4e6a-bd66-43041237c6f1/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/10420a75-350f-4e6a-bd66-43041237c6f1/thumbnail.jpg"
+    },
+    {
+     "id": "4fb13fa2-fdbb-4631-916a-cea3e8283932",
+     "title": "Episode 3",
+     "description": "Episode 3 - The James Epperly Show, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1711,
+     "airDate": "2024-10-14",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/4fb13fa2-fdbb-4631-916a-cea3e8283932",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/4fb13fa2-fdbb-4631-916a-cea3e8283932/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/4fb13fa2-fdbb-4631-916a-cea3e8283932/thumbnail.jpg"
+    },
+    {
+     "id": "5e762247-c3f2-41c0-8ef3-3fcc1b23bb24",
+     "title": "Episode 2",
+     "description": "Episode 2 - The James Epperly Show, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2024-10-07",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/5e762247-c3f2-41c0-8ef3-3fcc1b23bb24",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/5e762247-c3f2-41c0-8ef3-3fcc1b23bb24/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/5e762247-c3f2-41c0-8ef3-3fcc1b23bb24/thumbnail.jpg"
+    },
+    {
      "id": "b3115267-2ed3-4a28-8f44-211fef1fc996",
      "title": "Episode 1",
      "description": "Episode 1 - The James Epperly Show, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
@@ -408,6 +1122,61 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/b3115267-2ed3-4a28-8f44-211fef1fc996",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/b3115267-2ed3-4a28-8f44-211fef1fc996/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/b3115267-2ed3-4a28-8f44-211fef1fc996/thumbnail.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Worldview Matters",
+   "categories": [
+    "All Shows",
+    "Featured Programs",
+    "News & Culture",
+    "Recent Episodes"
+   ],
+   "episodes": [
+    {
+     "id": "9abfb141-3b45-4043-a796-3cf2ba5e398f",
+     "title": "Melissa Huray",
+     "description": "Melissa Huray - Worldview Matters, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1681,
+     "airDate": "2026-12-19",
+     "firstAired": "2026-12-19 15:30",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/9abfb141-3b45-4043-a796-3cf2ba5e398f",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/9abfb141-3b45-4043-a796-3cf2ba5e398f/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/9abfb141-3b45-4043-a796-3cf2ba5e398f/thumbnail.jpg"
+    },
+    {
+     "id": "1842897d-9082-499c-8d84-3d6039db808b",
+     "title": "Brian Thomas",
+     "description": "Brian Thomas - Worldview Matters, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1681,
+     "airDate": "2026-12-18",
+     "firstAired": "2026-12-18 11:30",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/1842897d-9082-499c-8d84-3d6039db808b",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/1842897d-9082-499c-8d84-3d6039db808b/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/1842897d-9082-499c-8d84-3d6039db808b/thumbnail.jpg"
+    },
+    {
+     "id": "1aa2f20c-7ac0-416b-827f-e8078e75b3c4",
+     "title": "Phoenix Hayes",
+     "description": "Phoenix Hayes - Worldview Matters, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1681,
+     "airDate": "2026-12-16",
+     "firstAired": "2026-12-16 11:30",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/1aa2f20c-7ac0-416b-827f-e8078e75b3c4",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/1aa2f20c-7ac0-416b-827f-e8078e75b3c4/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/1aa2f20c-7ac0-416b-827f-e8078e75b3c4/thumbnail.jpg"
+    },
+    {
+     "id": "0ea664fc-b82c-4b28-8bee-dbe9baa6fe2e",
+     "title": "Pete Garcia",
+     "description": "Pete Garcia - Worldview Matters, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1711,
+     "airDate": "2026-12-13",
+     "firstAired": "2026-12-13 14:30",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/0ea664fc-b82c-4b28-8bee-dbe9baa6fe2e",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/0ea664fc-b82c-4b28-8bee-dbe9baa6fe2e/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/0ea664fc-b82c-4b28-8bee-dbe9baa6fe2e/thumbnail.jpg"
     }
    ]
   }

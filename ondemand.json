@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:53:42",
+ "updated": "2026-12-30T18:32:51",
  "shows": [
   {
    "name": "Concepts of Faith with Charles Capps",
@@ -670,6 +670,28 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/a6bee37d-ec51-41ac-ad44-c05b7e36bf2c",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/a6bee37d-ec51-41ac-ad44-c05b7e36bf2c/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/a6bee37d-ec51-41ac-ad44-c05b7e36bf2c/thumbnail.jpg"
+    },
+    {
+     "id": "9ab1ac06-ccf8-4d4b-a921-65998741f108",
+     "title": "Gospel Truth with Andrew Wommack - November 27, 2026",
+     "description": "Gospel Truth with Andrew Wommack - November 27, 2026 - Gospel Truth with Andrew Wommack, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2026-11-27",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/9ab1ac06-ccf8-4d4b-a921-65998741f108",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/9ab1ac06-ccf8-4d4b-a921-65998741f108/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/9ab1ac06-ccf8-4d4b-a921-65998741f108/thumbnail.jpg"
+    },
+    {
+     "id": "4a3ecacd-0314-470b-8d35-d6d33ec9117e",
+     "title": "Gospel Truth with Andrew Wommack - November 26, 2026",
+     "description": "Gospel Truth with Andrew Wommack - November 26, 2026 - Gospel Truth with Andrew Wommack, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2026-11-26",
+     "firstAired": "2026-11-26 09:00",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/4a3ecacd-0314-470b-8d35-d6d33ec9117e",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/4a3ecacd-0314-470b-8d35-d6d33ec9117e/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/4a3ecacd-0314-470b-8d35-d6d33ec9117e/thumbnail.jpg"
     }
    ]
   },
@@ -1188,6 +1210,39 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/379252f8-612a-4a59-b2c6-3fcc20028aba",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/379252f8-612a-4a59-b2c6-3fcc20028aba/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/379252f8-612a-4a59-b2c6-3fcc20028aba/thumbnail.jpg"
+    },
+    {
+     "id": "b28ffe38-143e-4afe-93de-c789d906158e",
+     "title": "Miracle Word Today with Marilyn Hickey - November 30, 2026",
+     "description": "Miracle Word Today with Marilyn Hickey - November 30, 2026 - Miracle Word Today with Marilyn Hickey, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1710,
+     "airDate": "2026-11-30",
+     "firstAired": "2026-11-30 07:30",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/b28ffe38-143e-4afe-93de-c789d906158e",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/b28ffe38-143e-4afe-93de-c789d906158e/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/b28ffe38-143e-4afe-93de-c789d906158e/thumbnail.jpg"
+    },
+    {
+     "id": "4417dc9f-2f16-4205-b820-ab7adfddc22c",
+     "title": "Miracle Word Today with Marilyn Hickey - November 27, 2026",
+     "description": "Miracle Word Today with Marilyn Hickey - November 27, 2026 - Miracle Word Today with Marilyn Hickey, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2026-11-27",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/4417dc9f-2f16-4205-b820-ab7adfddc22c",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/4417dc9f-2f16-4205-b820-ab7adfddc22c/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/4417dc9f-2f16-4205-b820-ab7adfddc22c/thumbnail.jpg"
+    },
+    {
+     "id": "dd1da6b2-be22-49c8-8b12-3b92c107a450",
+     "title": "Miracle Word Today with Marilyn Hickey - November 26, 2026",
+     "description": "Miracle Word Today with Marilyn Hickey - November 26, 2026 - Miracle Word Today with Marilyn Hickey, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2026-11-26",
+     "firstAired": "2026-11-26 07:00",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/dd1da6b2-be22-49c8-8b12-3b92c107a450",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/dd1da6b2-be22-49c8-8b12-3b92c107a450/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/dd1da6b2-be22-49c8-8b12-3b92c107a450/thumbnail.jpg"
     }
    ]
   },
@@ -1630,6 +1685,39 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/0bc402c0-1f28-4e02-a930-0733eb394c96",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/0bc402c0-1f28-4e02-a930-0733eb394c96/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/0bc402c0-1f28-4e02-a930-0733eb394c96/thumbnail_df40dcdc.jpg"
+    },
+    {
+     "id": "3d7b9eff-7511-4947-a9d0-7d2ee3f2076a",
+     "title": "Olivier Melnick",
+     "description": "Olivier Melnick - Worldview Matters, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1681,
+     "airDate": "2026-11-30",
+     "firstAired": "2026-11-30 11:30",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/3d7b9eff-7511-4947-a9d0-7d2ee3f2076a",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/3d7b9eff-7511-4947-a9d0-7d2ee3f2076a/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/3d7b9eff-7511-4947-a9d0-7d2ee3f2076a/thumbnail_aa8c873e.jpg"
+    },
+    {
+     "id": "92734ffa-12a6-4f8b-a75a-cad3af9da567",
+     "title": "Kelsea Studebaker",
+     "description": "Kelsea Studebaker - Worldview Matters, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1681,
+     "airDate": "2026-11-29",
+     "firstAired": "2026-11-29 14:30",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/92734ffa-12a6-4f8b-a75a-cad3af9da567",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/92734ffa-12a6-4f8b-a75a-cad3af9da567/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/92734ffa-12a6-4f8b-a75a-cad3af9da567/thumbnail_5b7638e0.jpg"
+    },
+    {
+     "id": "6f50ae0a-c865-4e71-a507-61e5562a03b6",
+     "title": "Mark Henry",
+     "description": "Mark Henry - Worldview Matters, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1681,
+     "airDate": "2026-11-25",
+     "firstAired": "2026-11-25 11:30",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/6f50ae0a-c865-4e71-a507-61e5562a03b6",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/6f50ae0a-c865-4e71-a507-61e5562a03b6/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/6f50ae0a-c865-4e71-a507-61e5562a03b6/thumbnail_92c409fb.jpg"
     }
    ]
   }

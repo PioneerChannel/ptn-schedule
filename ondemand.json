@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:52:09",
+ "updated": "2026-12-30T16:54:38",
  "shows": [
   {
    "name": "Concepts of Faith with Charles Capps",
@@ -615,6 +615,28 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/c71153b9-b139-4f52-8ec0-c2be9bc71710",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/c71153b9-b139-4f52-8ec0-c2be9bc71710/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/c71153b9-b139-4f52-8ec0-c2be9bc71710/thumbnail.jpg"
+    },
+    {
+     "id": "15cdbbc2-6f48-4f2a-8a42-166f8cb702b6",
+     "title": "Gospel Truth with Andrew Wommack - December 3, 2026",
+     "description": "Gospel Truth with Andrew Wommack - December 3, 2026 - Gospel Truth with Andrew Wommack, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2026-12-03",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/15cdbbc2-6f48-4f2a-8a42-166f8cb702b6",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/15cdbbc2-6f48-4f2a-8a42-166f8cb702b6/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/15cdbbc2-6f48-4f2a-8a42-166f8cb702b6/thumbnail.jpg"
+    },
+    {
+     "id": "83277fea-a495-4bc6-85d7-9a83d04e23b4",
+     "title": "Gospel Truth with Andrew Wommack - December 1, 2026",
+     "description": "Gospel Truth with Andrew Wommack - December 1, 2026 - Gospel Truth with Andrew Wommack, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2026-12-01",
+     "firstAired": "2026-12-01 09:00",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/83277fea-a495-4bc6-85d7-9a83d04e23b4",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/83277fea-a495-4bc6-85d7-9a83d04e23b4/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/83277fea-a495-4bc6-85d7-9a83d04e23b4/thumbnail.jpg"
     }
    ]
   },
@@ -1089,6 +1111,39 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/c7b437bd-cb5f-4a1b-b03b-b44323d7c0b4",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/c7b437bd-cb5f-4a1b-b03b-b44323d7c0b4/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/c7b437bd-cb5f-4a1b-b03b-b44323d7c0b4/thumbnail.jpg"
+    },
+    {
+     "id": "21193f75-79c3-4218-8053-a4073fc23dc1",
+     "title": "Miracle Word Today with Marilyn Hickey - December 3, 2026",
+     "description": "Miracle Word Today with Marilyn Hickey - December 3, 2026 - Miracle Word Today with Marilyn Hickey, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2026-12-03",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/21193f75-79c3-4218-8053-a4073fc23dc1",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/21193f75-79c3-4218-8053-a4073fc23dc1/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/21193f75-79c3-4218-8053-a4073fc23dc1/thumbnail.jpg"
+    },
+    {
+     "id": "21d928e7-859b-4da0-b6e6-9d69b4b66cdd",
+     "title": "Miracle Word Today with Marilyn Hickey - December 2, 2026",
+     "description": "Miracle Word Today with Marilyn Hickey - December 2, 2026 - Miracle Word Today with Marilyn Hickey, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2026-12-02",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/21d928e7-859b-4da0-b6e6-9d69b4b66cdd",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/21d928e7-859b-4da0-b6e6-9d69b4b66cdd/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/21d928e7-859b-4da0-b6e6-9d69b4b66cdd/thumbnail.jpg"
+    },
+    {
+     "id": "379252f8-612a-4a59-b2c6-3fcc20028aba",
+     "title": "Miracle Word Today with Marilyn Hickey - December 1, 2026",
+     "description": "Miracle Word Today with Marilyn Hickey - December 1, 2026 - Miracle Word Today with Marilyn Hickey, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2026-12-01",
+     "firstAired": "2026-12-01 07:00",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/379252f8-612a-4a59-b2c6-3fcc20028aba",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/379252f8-612a-4a59-b2c6-3fcc20028aba/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/379252f8-612a-4a59-b2c6-3fcc20028aba/thumbnail.jpg"
     }
    ]
   },
@@ -1520,6 +1575,17 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/0ea664fc-b82c-4b28-8bee-dbe9baa6fe2e",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/0ea664fc-b82c-4b28-8bee-dbe9baa6fe2e/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/0ea664fc-b82c-4b28-8bee-dbe9baa6fe2e/thumbnail_27f226ed.jpg"
+    },
+    {
+     "id": "0bc402c0-1f28-4e02-a930-0733eb394c96",
+     "title": "Rodney Nielsen",
+     "description": "Rodney Nielsen - Worldview Matters, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1651,
+     "airDate": "2026-12-02",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/0bc402c0-1f28-4e02-a930-0733eb394c96",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/0bc402c0-1f28-4e02-a930-0733eb394c96/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/0bc402c0-1f28-4e02-a930-0733eb394c96/thumbnail_df40dcdc.jpg"
     }
    ]
   }

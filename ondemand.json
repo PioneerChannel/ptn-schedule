@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:40:01",
+ "updated": "2026-12-30T15:52:09",
  "shows": [
   {
    "name": "Concepts of Faith with Charles Capps",
@@ -349,6 +349,39 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/a5550cd3-0737-4c15-8f28-9924830a06fb",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/a5550cd3-0737-4c15-8f28-9924830a06fb/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/a5550cd3-0737-4c15-8f28-9924830a06fb/thumbnail.jpg"
+    },
+    {
+     "id": "3df950b5-1f5b-4014-9c2d-6827eb358074",
+     "title": "God's View - December 3, 2026",
+     "description": "God's View - December 3, 2026 - God's View, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1677,
+     "airDate": "2026-12-03",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/3df950b5-1f5b-4014-9c2d-6827eb358074",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/3df950b5-1f5b-4014-9c2d-6827eb358074/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/3df950b5-1f5b-4014-9c2d-6827eb358074/thumbnail.jpg"
+    },
+    {
+     "id": "7e62994a-40dd-4950-a822-afe133c9661f",
+     "title": "GV Charlene Interview #5  10-24-26",
+     "description": "GV Charlene Interview #5  10-24-26 - God's View, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1677,
+     "airDate": "2026-12-03",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/7e62994a-40dd-4950-a822-afe133c9661f",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/7e62994a-40dd-4950-a822-afe133c9661f/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/7e62994a-40dd-4950-a822-afe133c9661f/thumbnail.jpg"
+    },
+    {
+     "id": "c21bb6c2-a3f3-46b0-bca1-00f77735255a",
+     "title": "GV Charles Scaggs #1 10-24-26",
+     "description": "GV Charles Scaggs #1 10-24-26 - God's View, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1677,
+     "airDate": "2026-12-03",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/c21bb6c2-a3f3-46b0-bca1-00f77735255a",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/c21bb6c2-a3f3-46b0-bca1-00f77735255a/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/c21bb6c2-a3f3-46b0-bca1-00f77735255a/thumbnail.jpg"
     }
    ]
   },
@@ -825,6 +858,17 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/d874859d-87b4-4449-9a49-bd237f2c2302",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/d874859d-87b4-4449-9a49-bd237f2c2302/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/d874859d-87b4-4449-9a49-bd237f2c2302/thumbnail.jpg"
+    },
+    {
+     "id": "33eb5589-f9b2-4028-b5bc-42ac2a8edbe1",
+     "title": "Manna-Fest with Perry Stone - December 4, 2026",
+     "description": "Manna-Fest with Perry Stone - December 4, 2026 - Manna-Fest with Perry Stone, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2026-12-04",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/33eb5589-f9b2-4028-b5bc-42ac2a8edbe1",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/33eb5589-f9b2-4028-b5bc-42ac2a8edbe1/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/33eb5589-f9b2-4028-b5bc-42ac2a8edbe1/thumbnail.jpg"
     }
    ]
   },

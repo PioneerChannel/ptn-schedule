@@ -1,8 +1,9 @@
 {
- "updated": "2026-12-30T15:14:28",
+ "updated": "2026-12-30T15:40:01",
  "shows": [
   {
    "name": "Concepts of Faith with Charles Capps",
+   "image": "https://pioneerchannel.github.io/ptn-schedule/images/show-concepts-of-faith-with-charles-capps-45b9ce.jpg",
    "categories": [
     "All Shows",
     "Featured Programs",
@@ -57,6 +58,7 @@
   },
   {
    "name": "Faith & Law",
+   "image": "https://pioneerchannel.github.io/ptn-schedule/images/faith-law-16x9-6da395.jpg",
    "categories": [
     "All Shows",
     "News & Culture",
@@ -78,6 +80,7 @@
   },
   {
    "name": "Glory Road TV with Dr. Candice Smithyman",
+   "image": "https://pioneerchannel.github.io/ptn-schedule/images/show-glory-road-tv-with-dr-candice-smithyman-adc744.jpg",
    "categories": [
     "All Shows",
     "Recent Episodes"
@@ -175,6 +178,7 @@
   },
   {
    "name": "God's View",
+   "image": "https://pioneerchannel.github.io/ptn-schedule/images/show-gods-view-ad9ac2.jpg",
    "categories": [
     "All Shows",
     "Featured Programs",
@@ -334,11 +338,23 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/82f74142-77fd-4a3a-88b8-ff4d269095db",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/82f74142-77fd-4a3a-88b8-ff4d269095db/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/82f74142-77fd-4a3a-88b8-ff4d269095db/thumbnail.jpg"
+    },
+    {
+     "id": "a5550cd3-0737-4c15-8f28-9924830a06fb",
+     "title": "God's View - December 3, 2026",
+     "description": "God's View - December 3, 2026 - God's View, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1710,
+     "airDate": "2026-12-03",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/a5550cd3-0737-4c15-8f28-9924830a06fb",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/a5550cd3-0737-4c15-8f28-9924830a06fb/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/a5550cd3-0737-4c15-8f28-9924830a06fb/thumbnail.jpg"
     }
    ]
   },
   {
    "name": "Good Morning LIVE",
+   "image": "https://pioneerchannel.github.io/ptn-schedule/images/show-good-morning-live-5bea98.jpg",
    "categories": [
     "All Shows",
     "Featured Programs",
@@ -406,6 +422,7 @@
   },
   {
    "name": "Gospel Truth with Andrew Wommack",
+   "image": "https://pioneerchannel.github.io/ptn-schedule/images/show-gospel-truth-with-andrew-wommack-751755.jpg",
    "categories": [
     "All Shows",
     "Featured Programs",
@@ -570,6 +587,7 @@
   },
   {
    "name": "Hope City Church",
+   "image": "https://pioneerchannel.github.io/ptn-schedule/images/show-hope-city-church-aa295e.jpg",
    "categories": [
     "All Shows",
     "Church Online",
@@ -625,6 +643,7 @@
   },
   {
    "name": "Kyle Winkler",
+   "image": "https://pioneerchannel.github.io/ptn-schedule/images/show-kyle-winkler-5e9ce1.jpg",
    "categories": [
     "All Shows",
     "Recent Episodes"
@@ -700,6 +719,7 @@
   },
   {
    "name": "Life in Christ with Pastor Joe Spence",
+   "image": "https://pioneerchannel.github.io/ptn-schedule/images/show-life-in-christ-with-pastor-joe-spence-6d1433.jpg",
    "categories": [
     "All Shows",
     "Featured Programs",
@@ -765,6 +785,7 @@
   },
   {
    "name": "Manna-Fest with Perry Stone",
+   "image": "https://pioneerchannel.github.io/ptn-schedule/images/show-manna-fest-with-perry-stone-4a5d86.jpg",
    "categories": [
     "All Shows",
     "Featured Programs",
@@ -809,6 +830,7 @@
   },
   {
    "name": "Miracle Word Today with Marilyn Hickey",
+   "image": "https://pioneerchannel.github.io/ptn-schedule/images/show-miracle-word-today-with-marilyn-hickey-4a0816.jpg",
    "categories": [
     "All Shows",
     "Featured Programs",
@@ -1028,6 +1050,7 @@
   },
   {
    "name": "The James Epperly Show",
+   "image": "https://pioneerchannel.github.io/ptn-schedule/images/show-the-james-epperly-show-680b31.jpg",
    "categories": [
     "All Shows",
     "Featured Programs",
@@ -1402,6 +1425,7 @@
   },
   {
    "name": "Worldview Matters",
+   "image": "https://pioneerchannel.github.io/ptn-schedule/images/show-worldview-matters-801999.jpg",
    "categories": [
     "All Shows",
     "Featured Programs",

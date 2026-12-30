@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T13:07:18",
+ "updated": "2026-12-30T14:10:36",
  "shows": [
   {
    "name": "Concepts of Faith with Charles Capps",
@@ -213,6 +213,72 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/287df392-f472-4931-b491-f71301373bfb",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/287df392-f472-4931-b491-f71301373bfb/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/287df392-f472-4931-b491-f71301373bfb/thumbnail.jpg"
+    },
+    {
+     "id": "322e49b4-6a00-48ea-b38c-c0e2be06f308",
+     "title": "Charlene Interview",
+     "description": "Charlene Interview - God's View, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1710,
+     "airDate": "2026-12-06",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/322e49b4-6a00-48ea-b38c-c0e2be06f308",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/322e49b4-6a00-48ea-b38c-c0e2be06f308/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/322e49b4-6a00-48ea-b38c-c0e2be06f308/thumbnail.jpg"
+    },
+    {
+     "id": "8b32abe9-5c0d-49fd-b1a3-d840566092b8",
+     "title": "Rachelle Fletcher Interview",
+     "description": "Rachelle Fletcher Interview - God's View, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1710,
+     "airDate": "2026-12-06",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/8b32abe9-5c0d-49fd-b1a3-d840566092b8",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/8b32abe9-5c0d-49fd-b1a3-d840566092b8/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/8b32abe9-5c0d-49fd-b1a3-d840566092b8/thumbnail.jpg"
+    },
+    {
+     "id": "f1349c27-e380-4f19-b8e6-11705720fa5f",
+     "title": "God's View - December 5, 2026",
+     "description": "God's View - December 5, 2026 - God's View, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1710,
+     "airDate": "2026-12-05",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/f1349c27-e380-4f19-b8e6-11705720fa5f",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/f1349c27-e380-4f19-b8e6-11705720fa5f/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/f1349c27-e380-4f19-b8e6-11705720fa5f/thumbnail.jpg"
+    },
+    {
+     "id": "5a973fbc-2bdb-4d43-8837-add051b80219",
+     "title": "Whats Mine To Carry",
+     "description": "Whats Mine To Carry - God's View, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1710,
+     "airDate": "2026-12-05",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/5a973fbc-2bdb-4d43-8837-add051b80219",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/5a973fbc-2bdb-4d43-8837-add051b80219/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/5a973fbc-2bdb-4d43-8837-add051b80219/thumbnail.jpg"
+    },
+    {
+     "id": "78b7f69f-43fc-4d15-a30e-53318cd9165c",
+     "title": "Power Of Communion",
+     "description": "Power Of Communion - God's View, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1710,
+     "airDate": "2026-12-05",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/78b7f69f-43fc-4d15-a30e-53318cd9165c",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/78b7f69f-43fc-4d15-a30e-53318cd9165c/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/78b7f69f-43fc-4d15-a30e-53318cd9165c/thumbnail.jpg"
+    },
+    {
+     "id": "9d713204-ee3b-4157-b462-d95cf3800b8f",
+     "title": "Encourage Dont Quit",
+     "description": "Encourage Dont Quit - God's View, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1710,
+     "airDate": "2026-12-04",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/9d713204-ee3b-4157-b462-d95cf3800b8f",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/9d713204-ee3b-4157-b462-d95cf3800b8f/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/9d713204-ee3b-4157-b462-d95cf3800b8f/thumbnail.jpg"
     }
    ]
   },

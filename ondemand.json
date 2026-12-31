@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:58:22",
+ "updated": "2026-12-31T10:29:29",
  "shows": [
   {
    "name": "Believer's Voice of Victory",
@@ -74,6 +74,17 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/2fa0a02a-e843-49bd-9acb-651c6698b3c4",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/2fa0a02a-e843-49bd-9acb-651c6698b3c4/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/2fa0a02a-e843-49bd-9acb-651c6698b3c4/thumbnail.jpg"
+    },
+    {
+     "id": "d57740fb-db74-4456-bf4e-355c7a4ecb3f",
+     "title": "Believer's Voice of Victory - November 17, 2026",
+     "description": "Believer's Voice of Victory - November 17, 2026 - Believer's Voice of Victory, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1710,
+     "airDate": "2026-11-17",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/d57740fb-db74-4456-bf4e-355c7a4ecb3f",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/d57740fb-db74-4456-bf4e-355c7a4ecb3f/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/d57740fb-db74-4456-bf4e-355c7a4ecb3f/thumbnail.jpg"
     }
    ]
   },

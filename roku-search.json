@@ -8085,53 +8085,6 @@
    }
   },
   {
-   "id": "dd9b8bd9-89b3-4dd3-a4b7-c3718245cdc7",
-   "type": "episode",
-   "titles": [
-    {
-     "value": "Episode 15 - Don Colbert"
-    }
-   ],
-   "shortDescriptions": [
-    {
-     "value": "James Epperly talks with some of Christianity's leading voices about real-life situations, with practical, biblical answers and the life-changing love of Jesus."
-    }
-   ],
-   "releaseDate": "2026-11-20",
-   "genres": [
-    "religious",
-    "talk",
-    "interview"
-   ],
-   "advisoryRatings": [
-    {
-     "source": "USA_PR",
-     "value": "TVG"
-    }
-   ],
-   "images": [
-    {
-     "type": "main",
-     "url": "https://vz-6ee13a2a-3dc.b-cdn.net/dd9b8bd9-89b3-4dd3-a4b7-c3718245cdc7/thumbnail.jpg"
-    }
-   ],
-   "durationInSeconds": 1709,
-   "episodeInfo": {
-    "seriesId": "show-14873",
-    "episodeNumber": 15,
-    "seasonNumber": 1
-   },
-   "content": {
-    "playOptions": [
-     {
-      "license": "free",
-      "quality": "fhd",
-      "playId": "dd9b8bd9-89b3-4dd3-a4b7-c3718245cdc7"
-     }
-    ]
-   }
-  },
-  {
    "id": "74776fdf-41aa-4195-ae63-0e04930c615d",
    "type": "episode",
    "titles": [

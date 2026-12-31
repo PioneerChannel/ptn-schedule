@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:28:58",
+ "updated": "2026-12-31T08:58:33",
  "shows": [
   {
    "name": "Believer's Voice of Victory",
@@ -41,6 +41,17 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/1071b74a-0505-471e-b105-ee3623a6b08a",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/1071b74a-0505-471e-b105-ee3623a6b08a/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/1071b74a-0505-471e-b105-ee3623a6b08a/thumbnail.jpg"
+    },
+    {
+     "id": "8ce69f1c-c2a9-4027-942a-10a6611cff41",
+     "title": "Believer's Voice of Victory - November 17, 2026",
+     "description": "Believer's Voice of Victory - November 17, 2026 - Believer's Voice of Victory, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1710,
+     "airDate": "2026-11-17",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/8ce69f1c-c2a9-4027-942a-10a6611cff41",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/8ce69f1c-c2a9-4027-942a-10a6611cff41/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/8ce69f1c-c2a9-4027-942a-10a6611cff41/thumbnail.jpg"
     }
    ]
   },
@@ -173,17 +184,6 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/21073f58-8a24-4358-9b5c-0b13007fe781",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/21073f58-8a24-4358-9b5c-0b13007fe781/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/21073f58-8a24-4358-9b5c-0b13007fe781/thumbnail.jpg"
-    },
-    {
-     "id": "e0fa2421-fa05-4e45-9125-f989b6629a3f",
-     "title": "Concepts of Faith with Charles Capps - December 22, 2026",
-     "description": "Concepts of Faith with Charles Capps - December 22, 2026 - Concepts of Faith with Charles Capps, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
-     "seconds": 1710,
-     "airDate": "2026-12-22",
-     "firstAired": "2026-12-22 10:00",
-     "embed": "https://iframe.mediadelivery.net/embed/857438/e0fa2421-fa05-4e45-9125-f989b6629a3f",
-     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/e0fa2421-fa05-4e45-9125-f989b6629a3f/playlist.m3u8",
-     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/e0fa2421-fa05-4e45-9125-f989b6629a3f/thumbnail.jpg"
     },
     {
      "id": "90122603-8132-4083-934e-73ce91f1d56e",

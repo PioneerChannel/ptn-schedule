@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:28:23",
+ "updated": "2026-12-31T09:58:22",
  "shows": [
   {
    "name": "Believer's Voice of Victory",
@@ -63,6 +63,17 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/34e4c44a-42d0-4944-9997-d83d453dc035",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/34e4c44a-42d0-4944-9997-d83d453dc035/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/34e4c44a-42d0-4944-9997-d83d453dc035/thumbnail.jpg"
+    },
+    {
+     "id": "2fa0a02a-e843-49bd-9acb-651c6698b3c4",
+     "title": "Believer's Voice of Victory - November 17, 2026",
+     "description": "Believer's Voice of Victory - November 17, 2026 - Believer's Voice of Victory, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1710,
+     "airDate": "2026-11-17",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/2fa0a02a-e843-49bd-9acb-651c6698b3c4",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/2fa0a02a-e843-49bd-9acb-651c6698b3c4/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/2fa0a02a-e843-49bd-9acb-651c6698b3c4/thumbnail.jpg"
     }
    ]
   },
@@ -2327,6 +2338,17 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/85d48cab-8124-46cd-bdd5-3585d7630fe7",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/85d48cab-8124-46cd-bdd5-3585d7630fe7/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/85d48cab-8124-46cd-bdd5-3585d7630fe7/thumbnail_c343b02b.jpg"
+    },
+    {
+     "id": "e21e9bc2-7b8e-41d8-9a04-e3873db58195",
+     "title": "Episode 10",
+     "description": "Episode 10 - The James Epperly Show, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2024-12-02",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/e21e9bc2-7b8e-41d8-9a04-e3873db58195",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/e21e9bc2-7b8e-41d8-9a04-e3873db58195/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/e21e9bc2-7b8e-41d8-9a04-e3873db58195/thumbnail_a9a4b1e2.jpg"
     },
     {
      "id": "9b9312cb-3d2b-461b-a79f-2c8b204e0e88",

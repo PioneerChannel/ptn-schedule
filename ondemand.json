@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T04:03:39",
+ "updated": "2026-12-31T05:02:00",
  "shows": [
   {
    "name": "Billy Graham TV",
@@ -64,6 +64,17 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/ff1b6653-4c36-4b9a-998f-68beacd2a7be",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/ff1b6653-4c36-4b9a-998f-68beacd2a7be/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/ff1b6653-4c36-4b9a-998f-68beacd2a7be/thumbnail_98d7276d.jpg"
+    },
+    {
+     "id": "c4644b96-2ecf-4f2a-bb72-718be12c2480",
+     "title": "JesusFollowers.TV - HE IS HERE NOW - Pastor Brian Houston",
+     "description": "JesusFollowers.TV - HE IS HERE NOW - Pastor Brian Houston - Brian & Bobbie Houston, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 2754,
+     "airDate": "2026-11-25",
+     "firstAired": "2026-11-25 23:30",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/c4644b96-2ecf-4f2a-bb72-718be12c2480",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/c4644b96-2ecf-4f2a-bb72-718be12c2480/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/c4644b96-2ecf-4f2a-bb72-718be12c2480/thumbnail_86daa39d.jpg"
     }
    ]
   },
@@ -206,6 +217,27 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/10b5ab59-ca3a-4be4-9f55-eefc5dfb4621",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/10b5ab59-ca3a-4be4-9f55-eefc5dfb4621/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/10b5ab59-ca3a-4be4-9f55-eefc5dfb4621/thumbnail.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Focus on the Family",
+   "image": "https://pioneerchannel.github.io/ptn-schedule/images/show-focus-on-the-family-adf65c.jpg",
+   "categories": [
+    "All Shows",
+    "Recent Episodes"
+   ],
+   "episodes": [
+    {
+     "id": "847927ae-261e-4075-973e-c854f9afc4ed",
+     "title": "Simple Strategies to Build Financial Peace - Crystal Paine",
+     "description": "Simple Strategies to Build Financial Peace - Crystal Paine - Focus on the Family, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1686,
+     "airDate": "2026-11-24",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/847927ae-261e-4075-973e-c854f9afc4ed",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/847927ae-261e-4075-973e-c854f9afc4ed/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/847927ae-261e-4075-973e-c854f9afc4ed/thumbnail_636e36db.jpg"
     }
    ]
   },
@@ -1564,6 +1596,28 @@
    ]
   },
   {
+   "name": "Paula Today",
+   "image": "https://pioneerchannel.github.io/ptn-schedule/images/show-paula-today-71fa1c.jpg",
+   "categories": [
+    "All Shows",
+    "Featured Programs",
+    "Recent Episodes"
+   ],
+   "episodes": [
+    {
+     "id": "07c160ad-c8a1-4be7-9ee4-485592765258",
+     "title": "Paula Today - November 25, 2026",
+     "description": "Paula Today - November 25, 2026 - Paula Today, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2026-11-25",
+     "firstAired": "2026-11-25 15:30",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/07c160ad-c8a1-4be7-9ee4-485592765258",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/07c160ad-c8a1-4be7-9ee4-485592765258/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/07c160ad-c8a1-4be7-9ee4-485592765258/thumbnail.jpg"
+    }
+   ]
+  },
+  {
    "name": "Run the Streets with Debra George",
    "image": "https://pioneerchannel.github.io/ptn-schedule/images/show-run-the-streets-with-debra-george-11e175.jpg",
    "categories": [
@@ -1582,6 +1636,28 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/1b307fa7-36aa-4299-ba9d-78ac1c416c19",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/1b307fa7-36aa-4299-ba9d-78ac1c416c19/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/1b307fa7-36aa-4299-ba9d-78ac1c416c19/thumbnail.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Samuel Rodriguez",
+   "image": "https://pioneerchannel.github.io/ptn-schedule/images/show-samuel-rodriguez-11844b.jpg",
+   "categories": [
+    "All Shows",
+    "Featured Programs",
+    "Recent Episodes"
+   ],
+   "episodes": [
+    {
+     "id": "7795d9a0-0804-4e42-9516-29092d3f754d",
+     "title": "Samuel Rodriguez - November 25, 2026",
+     "description": "Samuel Rodriguez - November 25, 2026 - Samuel Rodriguez, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1648,
+     "airDate": "2026-11-25",
+     "firstAired": "2026-11-25 03:30",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/7795d9a0-0804-4e42-9516-29092d3f754d",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/7795d9a0-0804-4e42-9516-29092d3f754d/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/7795d9a0-0804-4e42-9516-29092d3f754d/thumbnail.jpg"
     }
    ]
   },

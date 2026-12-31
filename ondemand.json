@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-31T02:09:49",
+ "updated": "2026-12-31T03:09:56",
  "shows": [
+  {
+   "name": "Brian & Bobbie Houston",
+   "image": "https://pioneerchannel.github.io/ptn-schedule/images/show-brian-and-bobbie-houston-18c125.jpg",
+   "categories": [
+    "All Shows",
+    "Church Online",
+    "Featured Programs",
+    "Recent Episodes"
+   ],
+   "episodes": [
+    {
+     "id": "ff1b6653-4c36-4b9a-998f-68beacd2a7be",
+     "title": "JesusFollowers.TV - AGE IS JUST A THREE LETTER WORD - Pastor Bobbie Houston",
+     "description": "JesusFollowers.TV - AGE IS JUST A THREE LETTER WORD - Pastor Bobbie Houston - Brian & Bobbie Houston, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 2769,
+     "airDate": "2026-11-29",
+     "firstAired": "2026-11-29 11:30",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/ff1b6653-4c36-4b9a-998f-68beacd2a7be",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/ff1b6653-4c36-4b9a-998f-68beacd2a7be/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/ff1b6653-4c36-4b9a-998f-68beacd2a7be/thumbnail_98d7276d.jpg"
+    }
+   ]
+  },
   {
    "name": "Christian Music Countdown",
    "image": "https://pioneerchannel.github.io/ptn-schedule/images/show-christian-music-countdown-b66297.jpg",
@@ -75,6 +98,27 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/cad5a262-97f3-4d99-9b8e-cba9037ed0f6",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/cad5a262-97f3-4d99-9b8e-cba9037ed0f6/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/cad5a262-97f3-4d99-9b8e-cba9037ed0f6/thumbnail.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Desire of All Nations",
+   "image": "https://pioneerchannel.github.io/ptn-schedule/images/show-desire-of-all-nations-ce9845.jpg",
+   "categories": [
+    "All Shows",
+    "Recent Episodes"
+   ],
+   "episodes": [
+    {
+     "id": "d48fd393-ab9b-46c4-9462-0f8de902a25a",
+     "title": "Buenos Aires, Argentina (Pt.2) - #DOAN - Nathan Morris",
+     "description": "Buenos Aires, Argentina (Pt.2) - #DOAN - Nathan Morris - Desire of All Nations, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1627,
+     "airDate": "2026-11-30",
+     "firstAired": "2026-11-30 03:00",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/d48fd393-ab9b-46c4-9462-0f8de902a25a",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/d48fd393-ab9b-46c4-9462-0f8de902a25a/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/d48fd393-ab9b-46c4-9462-0f8de902a25a/thumbnail_123a7727.jpg"
     }
    ]
   },
@@ -873,6 +917,28 @@
    ]
   },
   {
+   "name": "Kingdom Connection with Jentezen Franklin",
+   "image": "https://pioneerchannel.github.io/ptn-schedule/images/show-kingdom-connection-with-jentezen-franklin-648b76.jpg",
+   "categories": [
+    "All Shows",
+    "Featured Programs",
+    "Recent Episodes"
+   ],
+   "episodes": [
+    {
+     "id": "c6d201a3-a10f-47ba-9648-829bbefcf91f",
+     "title": "Jentezen Franklin_PGM 1409",
+     "description": "Jentezen Franklin_PGM 1409 - Kingdom Connection with Jentezen Franklin, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1714,
+     "airDate": "2026-11-29",
+     "firstAired": "2026-11-29 13:00",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/c6d201a3-a10f-47ba-9648-829bbefcf91f",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/c6d201a3-a10f-47ba-9648-829bbefcf91f/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/c6d201a3-a10f-47ba-9648-829bbefcf91f/thumbnail.jpg"
+    }
+   ]
+  },
+  {
    "name": "Kyle Winkler",
    "image": "https://pioneerchannel.github.io/ptn-schedule/images/show-kyle-winkler-5e9ce1.jpg",
    "categories": [
@@ -1584,6 +1650,39 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/6f9ed4d6-4dcc-4955-bcbd-581141bdde4d",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/6f9ed4d6-4dcc-4955-bcbd-581141bdde4d/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/6f9ed4d6-4dcc-4955-bcbd-581141bdde4d/thumbnail_40131727.jpg"
+    },
+    {
+     "id": "1f63eb04-36f4-448a-85f2-a21c1b588952",
+     "title": "How Big Tech Is Secretly Shaping Your Desires and Pulling You Away From God - Doug Smith",
+     "description": "Are screens holding you back from the life God created you to live? Is it possible to draw boundaries with technology and social media that will help us be healthier and set a good example for our children? Doug Smith, an international speaker and author, offers answers to these key questions in his books: [UN]Intentional: How Screens Secretly Shape Your Desires and How You Can Break Free, and [UN]Intelligence: The Lies Behind Today’s AI and the Truths You Need to Thrive. Doug explains how technology today can take the place of Christ’s discipleship in our lives when we spend too much time scrolling or addictively responding to manipulative algorithms. Big Tech’s products are meant to be addictive, he warns. If you’re feeling like tech has a strong hold on your life, it’s probably time to set some boundaries to protect yourself and your kids.\nTAKEAWAYS\nBig Tech’s social media and AI are predatory technologies meant to gather data on you and manipulate you\nWe have to model good behavior for our kids so that they can see good digital health in action\nEstablish a mission for your family - a goal you can shoot for and form your decisions and guardrails around\nFind both of Doug’s essential books on Amazon and discover more of his resources at ThatDougSmith.com\n🛠 TOOLS AND RESOURCES FROM EPISODE\nHollywood Exposed download: https://counterculturemom.com/store/\nUnintentional book: https://link.amazon/B06DzsrWq\nAI is a Gift and Threat article: https://bit.ly/3V6MW1C\n🔗 CONNECT WITH DOUG SMITH\nWebsite: https://thatdougsmith.com/\nFacebook: https://www.facebook.com/thatdougsmith\n📢 THIS EPISODE SPONSORED BY\nYWAM: www.ywampublishing.com/tina\nLightpathLED (get 10% off with code TINA): https://bit.ly/lightpathTINA\nWaveguard (get 20% off with code TINA): https://waveguard.com/tina\nMedi-Share: https://www.medishare.com/tina\n🔗 CONNECT WITH COUNTER CULTURE MOM\nhttps://linktr.ee/CounterCultureMom\n📺 WATCH OUR PREVIOUS SHOWS\nhttps://theccmshow.lightcast.com/\n📲 GET OUR APP & FREE PARENT MEDIA GUIDE\nhttps://counterculturemom.com/download-new-app/\n💵 SUPPORT THE MISSION\n2025 Recap & 2026 Goals: https://bit.ly/2026CCM\nMake a Tax-Deductible Donation: https://counterculturemom.com/partner/",
+     "seconds": 1530,
+     "airDate": "2026-12-04",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/1f63eb04-36f4-448a-85f2-a21c1b588952",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/1f63eb04-36f4-448a-85f2-a21c1b588952/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/1f63eb04-36f4-448a-85f2-a21c1b588952/thumbnail_bc34bb61.jpg"
+    },
+    {
+     "id": "bf52a69f-df54-49d9-9ad7-e75e9be9764a",
+     "title": "Former Prostitute, Ex-Addict Helps Women Leave the Streets and Find Christ - Annette Smiley",
+     "description": "From Prostitution and Addiction to Rescuing Women Off Streets\nDESCRIPTION\nAfter four years in prison, Annette Smiley needed a safe place to go that would keep her off the streets and help her recover from a lifetime of sex trafficking and addiction. She found her sanctuary at the Seattle Gospel Mission, which provided the resources she critically needed to restart her life. Today, Annette is the director of the Women and Children’s Shelters within the ministry, helping to share God’s light with other women who desperately need rescue from their horrific situations and be transformed by the truth of the Gospel. Annette shares an in-depth perspective on her background and the steps that took her to prison and the comeback that God planned for her life. She shares key information about the Seattle Gospel Mission’s work and how believers can unite to support their ministry goals.\nTAKEAWAYS\nSeattle Gospel Mission provides mental health services, job training, chapel, and many other services\nThe mission offers Gospel-centered holistic care and case management\nAnnette helps women who come from a very tough place to stay off the streets and work in a healthy environment\nVisit UGM.org if you are interested in donating to Seattle Gospel Mission’s critical work\n🛠 TOOLS AND RESOURCES FROM EPISODE\nBook Tina to speak: https://bit.ly/4jWAgUI\nWomen and Children’s Shelter Opening video: https://bit.ly/3VTvXA1\n🔗 CONNECT WITH ANNETTE SMILEY\nWebsite: https://ugm.org/\nFacebook: https://www.facebook.com/SeattlesUGM\nInstagram: https://www.instagram.com/seattlesugm\nX: https://x.com/SeattlesUGM\nYouTube: https://www.youtube.com/user/SeattlesUGM\n📢 THIS EPISODE SPONSORED BY\nYWAM: www.ywampublishing.com/tina\nEcho Technologies (get 20% off): https://bit.ly/CCMflask\nWaveguard (get 20% off with code TINA): https://waveguard.com/tina\nValor Gear: shopvalorgear.com/tina\n🔗 CONNECT WITH COUNTER CULTURE MOM\nhttps://linktr.ee/CounterCultureMom\n📺 WATCH OUR PREVIOUS SHOWS\nhttps://theccmshow.lightcast.com/\n📲 GET OUR APP & FREE PARENT MEDIA GUIDE\nhttps://counterculturemom.com/download-new-app/\n💵 SUPPORT THE MISSION\n2025 Recap & 2026 Goals: https://bit.ly/2026CCM\nMake a Tax-Deductible Donation: https://counterculturemom.com/partner/",
+     "seconds": 1529,
+     "airDate": "2026-12-01",
+     "firstAired": "2026-12-01 18:00",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/bf52a69f-df54-49d9-9ad7-e75e9be9764a",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/bf52a69f-df54-49d9-9ad7-e75e9be9764a/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/bf52a69f-df54-49d9-9ad7-e75e9be9764a/thumbnail_c17da74b.jpg"
+    },
+    {
+     "id": "7f57d247-b6a4-4c3c-8332-1f84ca2ae9bd",
+     "title": "Homeless Teen and No One Knew: Challenging Stereotypes and Narratives - Jennifer Slattery",
+     "description": "Jennifer Slattery is an author, speaker, and podcaster. At one time, she was homeless. Now, God uses her experience to mightily help others destroy their stereotypes about what homelessness can look like and challenge women to experience the beautiful and full life Jesus Christ offers. Jennifer’s story is a testament to God’s grace: hailing from a chaotic family with lots of unprocessed trauma, Jennifer found herself homeless when she was very young. She reflects on how God protected her through that time, leading her into a better life filled with love and abundance. A miracle is that her husband had a key role in rescuing her off the streets. Jennifer’s healing journey was not easy, but today, her perspective brings key insight into what homelessness really is and how it can hide in plain sight.\nTAKEAWAYS\nSometimes homelessness is surprisingly deceptive\nMany people are homeless while they are also working or going to school\nJennifer prayed consistently for two things when she was younger: for forgiveness and for God to send someone to help her\nGod showed her grace through many other people\n🛠 TOOLS AND RESOURCES FROM EPISODE\nDownload the CCM App: https://bit.ly/4yLO2yf\n🔗 CONNECT WITH JENNIFER SLATTERY\nWebsite: https://jenniferslatterylivesoutloud.com/\nFacebook: https://bit.ly/4j3H5Dh\nInstagram: https://www.instagram.com/slatteryjennifer/\nYouTube: https://bit.ly/3X5yV4L\nPodcast: https://bit.ly/4tiZMpQ\n📢 THIS EPISODE SPONSORED BY\nWaveguard (get 20% off with code TINA): https://waveguard.com/tina\nValor Gear: shopvalorgear.com/tina\nLightpathLED (get 10% off with code TINA): https://bit.ly/lightpathTINA\nEcho Technologies (get 20% off): https://bit.ly/CCMflask\n🔗 CONNECT WITH COUNTER CULTURE MOM\nhttps://linktr.ee/CounterCultureMom\n📺 WATCH OUR PREVIOUS SHOWS\nhttps://theccmshow.lightcast.com/\n📲 GET OUR APP & FREE PARENT MEDIA GUIDE\nhttps://counterculturemom.com/download-new-app/\n💵 SUPPORT THE MISSION\n2025 Recap & 2026 Goals: https://bit.ly/2026CCM\nMake a Tax-Deductible Donation: https://counterculturemom.com/partner/",
+     "seconds": 1530,
+     "airDate": "2026-12-01",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/7f57d247-b6a4-4c3c-8332-1f84ca2ae9bd",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/7f57d247-b6a4-4c3c-8332-1f84ca2ae9bd/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/7f57d247-b6a4-4c3c-8332-1f84ca2ae9bd/thumbnail_5fd98ac7.jpg"
     }
    ]
   },
@@ -2023,6 +2122,17 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/c5b93cd3-bbf7-4d26-ab7d-648cf3664181",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/c5b93cd3-bbf7-4d26-ab7d-648cf3664181/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/c5b93cd3-bbf7-4d26-ab7d-648cf3664181/thumbnail_d0746d74.jpg"
+    },
+    {
+     "id": "4aa28ed4-755e-40f6-af7f-34f741828434",
+     "title": "The Wisdom of the Wisemen - Rod Parsley ft. Lisa Brunson & HML Choir - Sunday Morning",
+     "description": "The Wisdom of the Wisemen - Rod Parsley ft. Lisa Brunson & HML Choir - Sunday Morning - World Harvest Church, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 7125,
+     "airDate": "2026-12-07",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/4aa28ed4-755e-40f6-af7f-34f741828434",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/4aa28ed4-755e-40f6-af7f-34f741828434/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/4aa28ed4-755e-40f6-af7f-34f741828434/thumbnail_2ab66430.jpg"
     }
    ]
   },

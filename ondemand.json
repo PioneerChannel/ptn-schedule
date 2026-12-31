@@ -1,6 +1,49 @@
 {
- "updated": "2026-12-31T03:09:56",
+ "updated": "2026-12-31T04:03:39",
  "shows": [
+  {
+   "name": "Billy Graham TV",
+   "image": "https://pioneerchannel.github.io/ptn-schedule/images/show-billy-graham-tv-fa6514.jpg",
+   "categories": [
+    "All Shows",
+    "Recent Episodes"
+   ],
+   "episodes": [
+    {
+     "id": "907ae187-432b-4725-8091-204d61d37855",
+     "title": "TVS-261101 The Unfinished Mission PhWeb 2830 HD CC 8 Mbps",
+     "description": "TVS-261101 The Unfinished Mission PhWeb 2830 HD CC 8 Mbps - Billy Graham TV, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1710,
+     "airDate": "2026-11-25",
+     "firstAired": "2026-11-25 16:30",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/907ae187-432b-4725-8091-204d61d37855",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/907ae187-432b-4725-8091-204d61d37855/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/907ae187-432b-4725-8091-204d61d37855/thumbnail.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Breakthrough with Rod Parsley",
+   "image": "https://pioneerchannel.github.io/ptn-schedule/images/show-breakthrough-with-rod-parsley-b04002.jpg",
+   "categories": [
+    "All Shows",
+    "Featured Programs",
+    "Recent Episodes"
+   ],
+   "episodes": [
+    {
+     "id": "f38fdcb9-1f55-4da8-b8d9-cc04971cd56f",
+     "title": "Breakthrough with Rod Parsley - November 27, 2026",
+     "description": "Breakthrough with Rod Parsley - November 27, 2026 - Breakthrough with Rod Parsley, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1710,
+     "airDate": "2026-11-27",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/f38fdcb9-1f55-4da8-b8d9-cc04971cd56f",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/f38fdcb9-1f55-4da8-b8d9-cc04971cd56f/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/f38fdcb9-1f55-4da8-b8d9-cc04971cd56f/thumbnail.jpg"
+    }
+   ]
+  },
   {
    "name": "Brian & Bobbie Houston",
    "image": "https://pioneerchannel.github.io/ptn-schedule/images/show-brian-and-bobbie-houston-18c125.jpg",
@@ -917,6 +960,27 @@
    ]
   },
   {
+   "name": "It's Supernatural with Sid Roth",
+   "image": "https://pioneerchannel.github.io/ptn-schedule/images/show-its-supernatural-with-sid-roth-ca9fc8.jpg",
+   "categories": [
+    "All Shows",
+    "Recent Episodes"
+   ],
+   "episodes": [
+    {
+     "id": "59e1f8a7-e2ef-4247-b09a-e0dd06faecf9",
+     "title": "God Spoke to Me AUDIBLY... What’s Coming Is SHOCKING",
+     "description": "God Spoke to Me AUDIBLY... What’s Coming Is SHOCKING - It's Supernatural with Sid Roth, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1652,
+     "airDate": "2026-11-26",
+     "firstAired": "2026-11-26 10:00",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/59e1f8a7-e2ef-4247-b09a-e0dd06faecf9",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/59e1f8a7-e2ef-4247-b09a-e0dd06faecf9/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/59e1f8a7-e2ef-4247-b09a-e0dd06faecf9/thumbnail_22b4a8ba.jpg"
+    }
+   ]
+  },
+  {
    "name": "Kingdom Connection with Jentezen Franklin",
    "image": "https://pioneerchannel.github.io/ptn-schedule/images/show-kingdom-connection-with-jentezen-franklin-648b76.jpg",
    "categories": [
@@ -1522,6 +1586,27 @@
    ]
   },
   {
+   "name": "Seasons",
+   "image": "https://pioneerchannel.github.io/ptn-schedule/images/show-seasons-e6fc38.jpg",
+   "categories": [
+    "Pioneer Kids",
+    "Recent Episodes"
+   ],
+   "episodes": [
+    {
+     "id": "9049f611-0250-4246-b26d-cb44d1ae5c21",
+     "title": "Show 1 - Moving In CC",
+     "description": "Show 1 - Moving In CC - Seasons, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1718,
+     "airDate": "2026-11-29",
+     "firstAired": "2026-11-29 07:00",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/9049f611-0250-4246-b26d-cb44d1ae5c21",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/9049f611-0250-4246-b26d-cb44d1ae5c21/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/9049f611-0250-4246-b26d-cb44d1ae5c21/thumbnail.jpg"
+    }
+   ]
+  },
+  {
    "name": "The Counter Culture Mom Show",
    "image": "https://pioneerchannel.github.io/ptn-schedule/images/show-the-counter-culture-mom-show-e6ec22.jpg",
    "categories": [
@@ -1683,6 +1768,17 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/7f57d247-b6a4-4c3c-8332-1f84ca2ae9bd",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/7f57d247-b6a4-4c3c-8332-1f84ca2ae9bd/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/7f57d247-b6a4-4c3c-8332-1f84ca2ae9bd/thumbnail_5fd98ac7.jpg"
+    },
+    {
+     "id": "5c13df98-d6c3-4c38-8925-dd880bcb508f",
+     "title": "Beyond Food and Shelter: How Christ-Centered Care is Transforming Lives - Ryan LaSuer",
+     "description": "At Community Care Fellowship in Nashville, Tennessee, they provide radical hospitality and share the good news of Jesus Christ with everyone who walks through their doors, looking for help. Ryan LaSuer is the executive director of the ministry. He shares about the fellowship’s practical and dynamic ministry model, and how they help those who are experiencing homelessness or poverty get back on their feet by providing key resources and training. Ryan emphasizes the healing power of Jesus Christ and how central the Christ model is in the ministry. He also shares ways that locals can get involved to address homelessness in the Nashville area through prayer, donations, and volunteering.\nTAKEAWAYS\nCCF’s mobile housing program saw a housing placement rate of 73 percent in 2026; there are zero barriers to accessing CCF’s services\nThe ministry provides stabilizing services, transformational programming, and housing solutions\nCCF partners with many local organizations in the Nashville region: visit ccfnashville.org to learn more\nSupport the ministry by donating or by shopping CCF’s Amazon Wish List here: CCFamazon.com\n🛠 TOOLS AND RESOURCES FROM EPISODE\nPop Culture Purge Tour: text TOUR to 55444\nHome is… CCF video: https://bit.ly/4CptkGv\n🔗 CONNECT WITH COMMUNITY CARE FELLOWSHIP\nWebsite: https://www.ccfnashville.org/\nFacebook: https://www.facebook.com/CommunityCareFellowship/\nInstagram: https://www.instagram.com/c.c.f.nashville/\nYouTube: https://www.youtube.com/@CcfnashvilleOrg\n📢 THIS EPISODE SPONSORED BY\nLightpathLED (get 10% off with code TINA): https://bit.ly/lightpathTINA\nMedi-Share: https://www.medishare.com/tina\nWaveguard (get 20% off with code TINA): https://waveguard.com/tina\nYWAM: www.ywampublishing.com/tina\n🔗 CONNECT WITH COUNTER CULTURE MOM\nhttps://linktr.ee/CounterCultureMom\n📺 WATCH OUR PREVIOUS SHOWS\nhttps://theccmshow.lightcast.com/\n📲 GET OUR APP & FREE PARENT MEDIA GUIDE\nhttps://counterculturemom.com/download-new-app/\n💵 SUPPORT THE MISSION\n2025 Recap & 2026 Goals: https://bit.ly/2026CCM\nMake a Tax-Deductible Donation: https://counterculturemom.com/partner/",
+     "seconds": 1530,
+     "airDate": "2026-11-28",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/5c13df98-d6c3-4c38-8925-dd880bcb508f",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/5c13df98-d6c3-4c38-8925-dd880bcb508f/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/5c13df98-d6c3-4c38-8925-dd880bcb508f/thumbnail_792566cb.jpg"
     }
    ]
   },
@@ -2105,6 +2201,28 @@
    ]
   },
   {
+   "name": "Victory with Paul Daugherty",
+   "image": "https://pioneerchannel.github.io/ptn-schedule/images/show-victory-with-paul-daugherty-109375.jpg",
+   "categories": [
+    "All Shows",
+    "Featured Programs",
+    "Recent Episodes"
+   ],
+   "episodes": [
+    {
+     "id": "2d114aea-68c1-49cb-bede-98c3dadaffc9",
+     "title": "Victory with Paul Daugherty - November 29, 2026",
+     "description": "Victory with Paul Daugherty - November 29, 2026 - Victory with Paul Daugherty, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1710,
+     "airDate": "2026-11-29",
+     "firstAired": "2026-11-29 15:00",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/2d114aea-68c1-49cb-bede-98c3dadaffc9",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/2d114aea-68c1-49cb-bede-98c3dadaffc9/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/2d114aea-68c1-49cb-bede-98c3dadaffc9/thumbnail.jpg"
+    }
+   ]
+  },
+  {
    "name": "World Harvest Church",
    "image": "https://pioneerchannel.github.io/ptn-schedule/images/show-world-harvest-church-a91431.jpg",
    "categories": [
@@ -2133,6 +2251,17 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/4aa28ed4-755e-40f6-af7f-34f741828434",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/4aa28ed4-755e-40f6-af7f-34f741828434/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/4aa28ed4-755e-40f6-af7f-34f741828434/thumbnail_2ab66430.jpg"
+    },
+    {
+     "id": "f2450fd0-d009-49b8-8e9b-743743f68b5d",
+     "title": "Your Battle is Turning - Rod Parsley ft. Lisa Brunson - Sunday Morning",
+     "description": "Your Battle is Turning - Rod Parsley ft. Lisa Brunson - Sunday Morning - World Harvest Church, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 6964,
+     "airDate": "2026-11-30",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/f2450fd0-d009-49b8-8e9b-743743f68b5d",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/f2450fd0-d009-49b8-8e9b-743743f68b5d/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/f2450fd0-d009-49b8-8e9b-743743f68b5d/thumbnail_fd10db0c.jpg"
     }
    ]
   },

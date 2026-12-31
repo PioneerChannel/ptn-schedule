@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:57:03",
+ "updated": "2026-12-30T21:26:07",
  "shows": [
   {
    "name": "Concepts of Faith with Charles Capps",
@@ -1364,6 +1364,17 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/2a69b0ba-a39b-433a-a055-181ce4ec5a28",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/2a69b0ba-a39b-433a-a055-181ce4ec5a28/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/2a69b0ba-a39b-433a-a055-181ce4ec5a28/thumbnail.jpg"
+    },
+    {
+     "id": "3adcbcbe-6322-416e-bc76-c86bf51b8532",
+     "title": "Miracle Word Today with Marilyn Hickey - November 16, 2026",
+     "description": "Miracle Word Today with Marilyn Hickey - November 16, 2026 - Miracle Word Today with Marilyn Hickey, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2026-11-16",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/3adcbcbe-6322-416e-bc76-c86bf51b8532",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/3adcbcbe-6322-416e-bc76-c86bf51b8532/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/3adcbcbe-6322-416e-bc76-c86bf51b8532/thumbnail.jpg"
     }
    ]
   },

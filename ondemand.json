@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:52:53",
+ "updated": "2026-12-30T20:57:03",
  "shows": [
   {
    "name": "Concepts of Faith with Charles Capps",
@@ -758,6 +758,17 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/70e2099b-2786-4d1c-aff2-74630e502fc9",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/70e2099b-2786-4d1c-aff2-74630e502fc9/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/70e2099b-2786-4d1c-aff2-74630e502fc9/thumbnail.jpg"
+    },
+    {
+     "id": "e9c1cbd2-aa63-4ec6-9b54-30ef564e5ddc",
+     "title": "Gospel Truth with Andrew Wommack - November 16, 2026",
+     "description": "Gospel Truth with Andrew Wommack - November 16, 2026 - Gospel Truth with Andrew Wommack, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2026-11-16",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/e9c1cbd2-aa63-4ec6-9b54-30ef564e5ddc",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/e9c1cbd2-aa63-4ec6-9b54-30ef564e5ddc/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/e9c1cbd2-aa63-4ec6-9b54-30ef564e5ddc/thumbnail.jpg"
     }
    ]
   },

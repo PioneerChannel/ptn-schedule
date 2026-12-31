@@ -112,7 +112,7 @@
    "durationInSeconds": 1710,
    "episodeInfo": {
     "seriesId": "show-23171",
-    "episodeNumber": 111715,
+    "episodeNumber": 111716,
     "seasonNumber": 1
    },
    "content": {
@@ -337,7 +337,7 @@
    "durationInSeconds": 1710,
    "episodeInfo": {
     "seriesId": "show-23171",
-    "episodeNumber": 111712,
+    "episodeNumber": 111713,
     "seasonNumber": 1
    },
    "content": {
@@ -382,7 +382,7 @@
    "durationInSeconds": 1710,
    "episodeInfo": {
     "seriesId": "show-23171",
-    "episodeNumber": 11179,
+    "episodeNumber": 111710,
     "seasonNumber": 1
    },
    "content": {
@@ -472,7 +472,7 @@
    "durationInSeconds": 1710,
    "episodeInfo": {
     "seriesId": "show-23171",
-    "episodeNumber": 111714,
+    "episodeNumber": 111715,
     "seasonNumber": 1
    },
    "content": {
@@ -562,7 +562,7 @@
    "durationInSeconds": 1710,
    "episodeInfo": {
     "seriesId": "show-23171",
-    "episodeNumber": 111710,
+    "episodeNumber": 111711,
     "seasonNumber": 1
    },
    "content": {
@@ -652,7 +652,7 @@
    "durationInSeconds": 1710,
    "episodeInfo": {
     "seriesId": "show-23171",
-    "episodeNumber": 111711,
+    "episodeNumber": 111712,
     "seasonNumber": 1
    },
    "content": {
@@ -697,7 +697,7 @@
    "durationInSeconds": 1710,
    "episodeInfo": {
     "seriesId": "show-23171",
-    "episodeNumber": 111713,
+    "episodeNumber": 111714,
     "seasonNumber": 1
    },
    "content": {
@@ -706,6 +706,51 @@
       "license": "free",
       "quality": "fhd",
       "playId": "d5c7a3a4-1539-43cf-8b44-3fb4b3f45bf1"
+     }
+    ]
+   }
+  },
+  {
+   "id": "acd0c036-1787-4320-a876-4f1f60a10c69",
+   "type": "episode",
+   "titles": [
+    {
+     "value": "Believer's Voice of Victory - November 17, 2026"
+    }
+   ],
+   "shortDescriptions": [
+    {
+     "value": "Kenneth and Gloria Copeland keep the Word of God before your eyes, teaching you how to live victoriously."
+    }
+   ],
+   "releaseDate": "2026-11-17",
+   "genres": [
+    "religious"
+   ],
+   "advisoryRatings": [
+    {
+     "source": "USA_PR",
+     "value": "TVG"
+    }
+   ],
+   "images": [
+    {
+     "type": "main",
+     "url": "https://vz-6ee13a2a-3dc.b-cdn.net/acd0c036-1787-4320-a876-4f1f60a10c69/thumbnail.jpg"
+    }
+   ],
+   "durationInSeconds": 1710,
+   "episodeInfo": {
+    "seriesId": "show-23171",
+    "episodeNumber": 11179,
+    "seasonNumber": 1
+   },
+   "content": {
+    "playOptions": [
+     {
+      "license": "free",
+      "quality": "fhd",
+      "playId": "acd0c036-1787-4320-a876-4f1f60a10c69"
      }
     ]
    }

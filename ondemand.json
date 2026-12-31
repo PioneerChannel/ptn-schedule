@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:21:14",
+ "updated": "2026-12-31T07:07:12",
  "shows": [
   {
    "name": "Billy Graham TV",
@@ -2415,6 +2415,17 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/f2450fd0-d009-49b8-8e9b-743743f68b5d",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/f2450fd0-d009-49b8-8e9b-743743f68b5d/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/f2450fd0-d009-49b8-8e9b-743743f68b5d/thumbnail_fd10db0c.jpg"
+    },
+    {
+     "id": "9a043768-eea3-40b8-8116-8f8f856c87d9",
+     "title": "From Bondage to Breakthrough - Rod Parsley ft. Shana Wilson-Williams - Sunday Morning",
+     "description": "From Bondage to Breakthrough - Rod Parsley ft. Shana Wilson-Williams - Sunday Morning - World Harvest Church, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 7620,
+     "airDate": "2026-11-18",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/9a043768-eea3-40b8-8116-8f8f856c87d9",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/9a043768-eea3-40b8-8116-8f8f856c87d9/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/9a043768-eea3-40b8-8116-8f8f856c87d9/thumbnail_068961e5.jpg"
     }
    ]
   },

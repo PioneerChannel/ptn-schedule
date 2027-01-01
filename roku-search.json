@@ -2568,6 +2568,51 @@
    ]
   },
   {
+   "id": "02e23221-a203-449a-b3d5-b5e87d223157",
+   "type": "episode",
+   "titles": [
+    {
+     "value": "Gospel Truth with Andrew Wommack - January 1, 2027"
+    }
+   ],
+   "shortDescriptions": [
+    {
+     "value": "Andrew Wommack teaches the truth of the gospel, with a special emphasis on God's unconditional love and the balance between grace and faith."
+    }
+   ],
+   "releaseDate": "2027-01-01",
+   "genres": [
+    "religious"
+   ],
+   "advisoryRatings": [
+    {
+     "source": "USA_PR",
+     "value": "TVG"
+    }
+   ],
+   "images": [
+    {
+     "type": "main",
+     "url": "https://vz-6ee13a2a-3dc.b-cdn.net/02e23221-a203-449a-b3d5-b5e87d223157/thumbnail.jpg"
+    }
+   ],
+   "durationInSeconds": 1709,
+   "episodeInfo": {
+    "seriesId": "show-14880",
+    "episodeNumber": 101,
+    "seasonNumber": 2
+   },
+   "content": {
+    "playOptions": [
+     {
+      "license": "free",
+      "quality": "fhd",
+      "playId": "02e23221-a203-449a-b3d5-b5e87d223157"
+     }
+    ]
+   }
+  },
+  {
    "id": "a074e3e4-75c2-4e62-a463-32305e021549",
    "type": "episode",
    "titles": [
@@ -4981,6 +5026,51 @@
      "url": "https://pioneerchannel.github.io/ptn-schedule/images/show-miracle-word-today-with-marilyn-hickey-4a0816.jpg"
     }
    ]
+  },
+  {
+   "id": "e6a926a8-628d-4380-af22-51b61f136f99",
+   "type": "episode",
+   "titles": [
+    {
+     "value": "Miracle Word Today with Marilyn Hickey - January 1, 2027"
+    }
+   ],
+   "shortDescriptions": [
+    {
+     "value": "Biblical teaching, inspirational guests and classic messages from Marilyn Hickey, to strengthen your faith and inspire hope."
+    }
+   ],
+   "releaseDate": "2027-01-01",
+   "genres": [
+    "religious"
+   ],
+   "advisoryRatings": [
+    {
+     "source": "USA_PR",
+     "value": "TVG"
+    }
+   ],
+   "images": [
+    {
+     "type": "main",
+     "url": "https://vz-6ee13a2a-3dc.b-cdn.net/e6a926a8-628d-4380-af22-51b61f136f99/thumbnail.jpg"
+    }
+   ],
+   "durationInSeconds": 1709,
+   "episodeInfo": {
+    "seriesId": "show-14906",
+    "episodeNumber": 101,
+    "seasonNumber": 2
+   },
+   "content": {
+    "playOptions": [
+     {
+      "license": "free",
+      "quality": "fhd",
+      "playId": "e6a926a8-628d-4380-af22-51b61f136f99"
+     }
+    ]
+   }
   },
   {
    "id": "9747ae48-91ff-48c7-82e6-08be7a08104e",

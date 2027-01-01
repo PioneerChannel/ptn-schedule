@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:56:31",
+ "updated": "2027-01-01T13:26:31",
  "shows": [
   {
    "name": "Believer's Voice of Victory",
@@ -2239,6 +2239,17 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/a066e711-daba-493e-b265-07a7dd8a7ce8",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/a066e711-daba-493e-b265-07a7dd8a7ce8/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/a066e711-daba-493e-b265-07a7dd8a7ce8/thumbnail_e0fbdab3.jpg"
+    },
+    {
+     "id": "910d1f14-f7a8-4e66-ae74-5b84b096aa90",
+     "title": "Episode 18 - Todd Mullins",
+     "description": "Episode 18 - Todd Mullins - The James Epperly Show, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2025-03-03",
+     "firstAired": "",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/910d1f14-f7a8-4e66-ae74-5b84b096aa90",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/910d1f14-f7a8-4e66-ae74-5b84b096aa90/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/910d1f14-f7a8-4e66-ae74-5b84b096aa90/thumbnail_5d2f8321.jpg"
     },
     {
      "id": "9f3e24c5-ee55-4fa2-9f51-a61aa32e0498",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:26:30",
+ "updated": "2027-01-01T00:52:16",
  "shows": [
   {
    "name": "Believer's Voice of Victory",
@@ -669,6 +669,17 @@
    ],
    "episodes": [
     {
+     "id": "02e23221-a203-449a-b3d5-b5e87d223157",
+     "title": "Gospel Truth with Andrew Wommack - January 1, 2027",
+     "description": "Gospel Truth with Andrew Wommack - January 1, 2027 - Gospel Truth with Andrew Wommack, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2027-01-01",
+     "firstAired": "2027-01-01 09:00",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/02e23221-a203-449a-b3d5-b5e87d223157",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/02e23221-a203-449a-b3d5-b5e87d223157/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/02e23221-a203-449a-b3d5-b5e87d223157/thumbnail.jpg"
+    },
+    {
      "id": "a074e3e4-75c2-4e62-a463-32305e021549",
      "title": "Gospel Truth with Andrew Wommack - December 31, 2026",
      "description": "Gospel Truth with Andrew Wommack - December 31, 2026 - Gospel Truth with Andrew Wommack, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
@@ -1284,6 +1295,17 @@
     "Recent Episodes"
    ],
    "episodes": [
+    {
+     "id": "e6a926a8-628d-4380-af22-51b61f136f99",
+     "title": "Miracle Word Today with Marilyn Hickey - January 1, 2027",
+     "description": "Miracle Word Today with Marilyn Hickey - January 1, 2027 - Miracle Word Today with Marilyn Hickey, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1709,
+     "airDate": "2027-01-01",
+     "firstAired": "2027-01-01 07:00",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/e6a926a8-628d-4380-af22-51b61f136f99",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/e6a926a8-628d-4380-af22-51b61f136f99/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/e6a926a8-628d-4380-af22-51b61f136f99/thumbnail.jpg"
+    },
     {
      "id": "9747ae48-91ff-48c7-82e6-08be7a08104e",
      "title": "Miracle Word Today with Marilyn Hickey - December 31, 2026",

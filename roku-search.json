@@ -8833,6 +8833,53 @@
    }
   },
   {
+   "id": "910d1f14-f7a8-4e66-ae74-5b84b096aa90",
+   "type": "episode",
+   "titles": [
+    {
+     "value": "Episode 18 - Todd Mullins"
+    }
+   ],
+   "shortDescriptions": [
+    {
+     "value": "James Epperly talks with some of Christianity's leading voices about real-life situations, with practical, biblical answers and the life-changing love of Jesus."
+    }
+   ],
+   "releaseDate": "2025-03-03",
+   "genres": [
+    "religious",
+    "talk",
+    "interview"
+   ],
+   "advisoryRatings": [
+    {
+     "source": "USA_PR",
+     "value": "TVG"
+    }
+   ],
+   "images": [
+    {
+     "type": "main",
+     "url": "https://vz-6ee13a2a-3dc.b-cdn.net/910d1f14-f7a8-4e66-ae74-5b84b096aa90/thumbnail_5d2f8321.jpg"
+    }
+   ],
+   "durationInSeconds": 1709,
+   "episodeInfo": {
+    "seriesId": "show-14873",
+    "episodeNumber": 18,
+    "seasonNumber": 1
+   },
+   "content": {
+    "playOptions": [
+     {
+      "license": "free",
+      "quality": "fhd",
+      "playId": "910d1f14-f7a8-4e66-ae74-5b84b096aa90"
+     }
+    ]
+   }
+  },
+  {
    "id": "9f3e24c5-ee55-4fa2-9f51-a61aa32e0498",
    "type": "episode",
    "titles": [

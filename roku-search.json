@@ -4518,51 +4518,6 @@
    }
   },
   {
-   "id": "fdb201d6-2596-4943-b183-9805139113eb",
-   "type": "episode",
-   "titles": [
-    {
-     "value": "Faithfulness - A servants heart - Part 1"
-    }
-   ],
-   "shortDescriptions": [
-    {
-     "value": "Pastor Joe Spence teaches how to live victoriously in every area of your life."
-    }
-   ],
-   "releaseDate": "2026-12-21",
-   "genres": [
-    "religious"
-   ],
-   "advisoryRatings": [
-    {
-     "source": "USA_PR",
-     "value": "TVG"
-    }
-   ],
-   "images": [
-    {
-     "type": "main",
-     "url": "https://vz-6ee13a2a-3dc.b-cdn.net/fdb201d6-2596-4943-b183-9805139113eb/thumbnail_3a07f78d.jpg"
-    }
-   ],
-   "durationInSeconds": 1713,
-   "episodeInfo": {
-    "seriesId": "show-17013",
-    "episodeNumber": 1221,
-    "seasonNumber": 1
-   },
-   "content": {
-    "playOptions": [
-     {
-      "license": "free",
-      "quality": "fhd",
-      "playId": "fdb201d6-2596-4943-b183-9805139113eb"
-     }
-    ]
-   }
-  },
-  {
    "id": "420da4dd-1952-4a36-b485-02d043f22b7e",
    "type": "episode",
    "titles": [

@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:26:29",
+ "updated": "2027-01-02T00:26:52",
  "shows": [
   {
    "name": "Believer's Voice of Victory",
@@ -660,6 +660,27 @@
    ]
   },
   {
+   "name": "Gospel Time Square",
+   "image": "https://pioneerchannel.github.io/ptn-schedule/images/show-gospel-time-square-2c1c50.jpg",
+   "categories": [
+    "Pioneer Kids",
+    "Recent Episodes"
+   ],
+   "episodes": [
+    {
+     "id": "0080ea92-5bb1-41ab-8d75-b9050c9b1bd4",
+     "title": "GTS_S01E07_Right Choices-SNTV",
+     "description": "GTS_S01E07_Right Choices-SNTV - Gospel Time Square, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1721,
+     "airDate": "2027-01-02",
+     "firstAired": "2027-01-02 10:00",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/0080ea92-5bb1-41ab-8d75-b9050c9b1bd4",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/0080ea92-5bb1-41ab-8d75-b9050c9b1bd4/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/0080ea92-5bb1-41ab-8d75-b9050c9b1bd4/thumbnail.jpg"
+    }
+   ]
+  },
+  {
    "name": "Gospel Truth with Andrew Wommack",
    "image": "https://pioneerchannel.github.io/ptn-schedule/images/show-gospel-truth-with-andrew-wommack-751755.jpg",
    "categories": [
@@ -1128,6 +1149,27 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/eb7ac3df-e7cb-4278-9ab3-2a3672c22c19",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/eb7ac3df-e7cb-4278-9ab3-2a3672c22c19/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/eb7ac3df-e7cb-4278-9ab3-2a3672c22c19/thumbnail_b6f6546e.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Lessons From the Bible with Pastor Doug",
+   "image": "https://pioneerchannel.github.io/ptn-schedule/images/show-lessons-from-the-bible-with-pastor-doug-2e2da6.jpg",
+   "categories": [
+    "Pioneer Kids",
+    "Recent Episodes"
+   ],
+   "episodes": [
+    {
+     "id": "c1c83dcf-f052-458b-bd06-9e90d5a439fd",
+     "title": "Net_S1E05_GodGivesMeHope",
+     "description": "Net_S1E05_GodGivesMeHope - Lessons From the Bible with Pastor Doug, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1712,
+     "airDate": "2027-01-02",
+     "firstAired": "2027-01-02 10:30",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/c1c83dcf-f052-458b-bd06-9e90d5a439fd",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/c1c83dcf-f052-458b-bd06-9e90d5a439fd/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/c1c83dcf-f052-458b-bd06-9e90d5a439fd/thumbnail.jpg"
     }
    ]
   },

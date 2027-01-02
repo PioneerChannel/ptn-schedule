@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T09:03:13",
+ "updated": "2027-01-02T10:17:58",
  "shows": [
   {
    "name": "Believer's Voice of Victory",
@@ -709,6 +709,17 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/0080ea92-5bb1-41ab-8d75-b9050c9b1bd4",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/0080ea92-5bb1-41ab-8d75-b9050c9b1bd4/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/0080ea92-5bb1-41ab-8d75-b9050c9b1bd4/thumbnail.jpg"
+    },
+    {
+     "id": "ed73dd7c-fb78-43c0-a74e-ec5c769fe009",
+     "title": "Family",
+     "description": "Family - Gospel Time Square, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1718,
+     "airDate": "2027-01-02",
+     "firstAired": "2027-01-02 07:30",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/ed73dd7c-fb78-43c0-a74e-ec5c769fe009",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/ed73dd7c-fb78-43c0-a74e-ec5c769fe009/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/ed73dd7c-fb78-43c0-a74e-ec5c769fe009/thumbnail.jpg"
     }
    ]
   },

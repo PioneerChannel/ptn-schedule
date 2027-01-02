@@ -2599,7 +2599,7 @@
    "durationInSeconds": 1721,
    "episodeInfo": {
     "seriesId": "show-23145",
-    "episodeNumber": 102,
+    "episodeNumber": 1022,
     "seasonNumber": 2
    },
    "content": {
@@ -2608,6 +2608,51 @@
       "license": "free",
       "quality": "fhd",
       "playId": "0080ea92-5bb1-41ab-8d75-b9050c9b1bd4"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ed73dd7c-fb78-43c0-a74e-ec5c769fe009",
+   "type": "episode",
+   "titles": [
+    {
+     "value": "Family"
+    }
+   ],
+   "shortDescriptions": [
+    {
+     "value": "Friends meet at Gospel Time Square, the corner of 7th Street and Narrow Way, to learn about God together."
+    }
+   ],
+   "releaseDate": "2027-01-02",
+   "genres": [
+    "religious"
+   ],
+   "advisoryRatings": [
+    {
+     "source": "USA_PR",
+     "value": "TVG"
+    }
+   ],
+   "images": [
+    {
+     "type": "main",
+     "url": "https://pioneerchannel.github.io/ptn-schedule/images/show-gospel-time-square-2c1c50.jpg"
+    }
+   ],
+   "durationInSeconds": 1718,
+   "episodeInfo": {
+    "seriesId": "show-23145",
+    "episodeNumber": 102,
+    "seasonNumber": 2
+   },
+   "content": {
+    "playOptions": [
+     {
+      "license": "free",
+      "quality": "fhd",
+      "playId": "ed73dd7c-fb78-43c0-a74e-ec5c769fe009"
      }
     ]
    }

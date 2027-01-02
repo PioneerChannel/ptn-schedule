@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T04:27:47",
+ "updated": "2027-01-02T05:27:40",
  "shows": [
   {
    "name": "Believer's Voice of Victory",
@@ -1203,6 +1203,17 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/41b5b68a-6c76-4a60-859b-e53f233904ba",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/41b5b68a-6c76-4a60-859b-e53f233904ba/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/41b5b68a-6c76-4a60-859b-e53f233904ba/thumbnail_1e98c78c.jpg"
+    },
+    {
+     "id": "fdb201d6-2596-4943-b183-9805139113eb",
+     "title": "Faithfulness - A servants heart - Part 1",
+     "description": "Faithfulness - A servants heart - Part 1 - Life in Christ with Pastor Joe Spence, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1713,
+     "airDate": "2026-12-21",
+     "firstAired": "2026-12-21 16:30",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/fdb201d6-2596-4943-b183-9805139113eb",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/fdb201d6-2596-4943-b183-9805139113eb/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/fdb201d6-2596-4943-b183-9805139113eb/thumbnail_3a07f78d.jpg"
     },
     {
      "id": "420da4dd-1952-4a36-b485-02d043f22b7e",

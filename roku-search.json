@@ -2538,6 +2538,81 @@
    }
   },
   {
+   "id": "show-23145",
+   "type": "series",
+   "titles": [
+    {
+     "value": "Gospel Time Square"
+    }
+   ],
+   "shortDescriptions": [
+    {
+     "value": "Friends meet at Gospel Time Square, the corner of 7th Street and Narrow Way, to learn about God together."
+    }
+   ],
+   "releaseYear": 2027,
+   "genres": [
+    "religious"
+   ],
+   "advisoryRatings": [
+    {
+     "source": "USA_PR",
+     "value": "TVG"
+    }
+   ],
+   "images": [
+    {
+     "type": "main",
+     "url": "https://pioneerchannel.github.io/ptn-schedule/images/show-gospel-time-square-2c1c50.jpg"
+    }
+   ]
+  },
+  {
+   "id": "0080ea92-5bb1-41ab-8d75-b9050c9b1bd4",
+   "type": "episode",
+   "titles": [
+    {
+     "value": "GTS_S01E07_Right Choices-SNTV"
+    }
+   ],
+   "shortDescriptions": [
+    {
+     "value": "Friends meet at Gospel Time Square, the corner of 7th Street and Narrow Way, to learn about God together."
+    }
+   ],
+   "releaseDate": "2027-01-02",
+   "genres": [
+    "religious"
+   ],
+   "advisoryRatings": [
+    {
+     "source": "USA_PR",
+     "value": "TVG"
+    }
+   ],
+   "images": [
+    {
+     "type": "main",
+     "url": "https://pioneerchannel.github.io/ptn-schedule/images/show-gospel-time-square-2c1c50.jpg"
+    }
+   ],
+   "durationInSeconds": 1721,
+   "episodeInfo": {
+    "seriesId": "show-23145",
+    "episodeNumber": 102,
+    "seasonNumber": 2
+   },
+   "content": {
+    "playOptions": [
+     {
+      "license": "free",
+      "quality": "fhd",
+      "playId": "0080ea92-5bb1-41ab-8d75-b9050c9b1bd4"
+     }
+    ]
+   }
+  },
+  {
    "id": "show-14880",
    "type": "series",
    "titles": [
@@ -4393,6 +4468,81 @@
       "license": "free",
       "quality": "fhd",
       "playId": "eb7ac3df-e7cb-4278-9ab3-2a3672c22c19"
+     }
+    ]
+   }
+  },
+  {
+   "id": "show-23146",
+   "type": "series",
+   "titles": [
+    {
+     "value": "Lessons From the Bible with Pastor Doug"
+    }
+   ],
+   "shortDescriptions": [
+    {
+     "value": "Pastor Doug, Dusty, Amelia and friends learn about the Bible and how to live it."
+    }
+   ],
+   "releaseYear": 2027,
+   "genres": [
+    "religious"
+   ],
+   "advisoryRatings": [
+    {
+     "source": "USA_PR",
+     "value": "TVG"
+    }
+   ],
+   "images": [
+    {
+     "type": "main",
+     "url": "https://pioneerchannel.github.io/ptn-schedule/images/show-lessons-from-the-bible-with-pastor-doug-2e2da6.jpg"
+    }
+   ]
+  },
+  {
+   "id": "c1c83dcf-f052-458b-bd06-9e90d5a439fd",
+   "type": "episode",
+   "titles": [
+    {
+     "value": "Net_S1E05_GodGivesMeHope"
+    }
+   ],
+   "shortDescriptions": [
+    {
+     "value": "Pastor Doug, Dusty, Amelia and friends learn about the Bible and how to live it."
+    }
+   ],
+   "releaseDate": "2027-01-02",
+   "genres": [
+    "religious"
+   ],
+   "advisoryRatings": [
+    {
+     "source": "USA_PR",
+     "value": "TVG"
+    }
+   ],
+   "images": [
+    {
+     "type": "main",
+     "url": "https://pioneerchannel.github.io/ptn-schedule/images/show-lessons-from-the-bible-with-pastor-doug-2e2da6.jpg"
+    }
+   ],
+   "durationInSeconds": 1712,
+   "episodeInfo": {
+    "seriesId": "show-23146",
+    "episodeNumber": 102,
+    "seasonNumber": 2
+   },
+   "content": {
+    "playOptions": [
+     {
+      "license": "free",
+      "quality": "fhd",
+      "playId": "c1c83dcf-f052-458b-bd06-9e90d5a439fd"
      }
     ]
    }

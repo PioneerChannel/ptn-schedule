@@ -2572,7 +2572,7 @@
    "type": "episode",
    "titles": [
     {
-     "value": "GTS_S01E07_Right Choices-SNTV"
+     "value": "Right Choices"
     }
    ],
    "shortDescriptions": [
@@ -4507,7 +4507,7 @@
    "type": "episode",
    "titles": [
     {
-     "value": "Net_S1E05_GodGivesMeHope"
+     "value": "God Gives Me Hope"
     }
    ],
    "shortDescriptions": [
@@ -4534,7 +4534,7 @@
    "durationInSeconds": 1712,
    "episodeInfo": {
     "seriesId": "show-23146",
-    "episodeNumber": 102,
+    "episodeNumber": 1022,
     "seasonNumber": 2
    },
    "content": {
@@ -4543,6 +4543,51 @@
       "license": "free",
       "quality": "fhd",
       "playId": "c1c83dcf-f052-458b-bd06-9e90d5a439fd"
+     }
+    ]
+   }
+  },
+  {
+   "id": "22cf1783-aedb-4aa7-bbdb-8c5218506565",
+   "type": "episode",
+   "titles": [
+    {
+     "value": "God Rewards Patience"
+    }
+   ],
+   "shortDescriptions": [
+    {
+     "value": "Pastor Doug, Dusty, Amelia and friends learn about the Bible and how to live it."
+    }
+   ],
+   "releaseDate": "2027-01-02",
+   "genres": [
+    "religious"
+   ],
+   "advisoryRatings": [
+    {
+     "source": "USA_PR",
+     "value": "TVG"
+    }
+   ],
+   "images": [
+    {
+     "type": "main",
+     "url": "https://pioneerchannel.github.io/ptn-schedule/images/show-lessons-from-the-bible-with-pastor-doug-2e2da6.jpg"
+    }
+   ],
+   "durationInSeconds": 1710,
+   "episodeInfo": {
+    "seriesId": "show-23146",
+    "episodeNumber": 102,
+    "seasonNumber": 2
+   },
+   "content": {
+    "playOptions": [
+     {
+      "license": "free",
+      "quality": "fhd",
+      "playId": "22cf1783-aedb-4aa7-bbdb-8c5218506565"
      }
     ]
    }
@@ -6781,6 +6826,51 @@
      "url": "https://pioneerchannel.github.io/ptn-schedule/images/show-seasons-e6fc38.jpg"
     }
    ]
+  },
+  {
+   "id": "bcd7f9a6-ae5b-4713-8f21-4d4286803b70",
+   "type": "episode",
+   "titles": [
+    {
+     "value": "Appreciation Day"
+    }
+   ],
+   "shortDescriptions": [
+    {
+     "value": "Josh and his sister Lexie go to live with their grandparents and discover that God is faithful even in hard times. For the whole family."
+    }
+   ],
+   "releaseDate": "2027-01-02",
+   "genres": [
+    "religious"
+   ],
+   "advisoryRatings": [
+    {
+     "source": "USA_PR",
+     "value": "TVG"
+    }
+   ],
+   "images": [
+    {
+     "type": "main",
+     "url": "https://vz-6ee13a2a-3dc.b-cdn.net/bcd7f9a6-ae5b-4713-8f21-4d4286803b70/thumbnail.jpg"
+    }
+   ],
+   "durationInSeconds": 1711,
+   "episodeInfo": {
+    "seriesId": "show-23144",
+    "episodeNumber": 102,
+    "seasonNumber": 2
+   },
+   "content": {
+    "playOptions": [
+     {
+      "license": "free",
+      "quality": "fhd",
+      "playId": "bcd7f9a6-ae5b-4713-8f21-4d4286803b70"
+     }
+    ]
+   }
   },
   {
    "id": "9049f611-0250-4246-b26d-cb44d1ae5c21",

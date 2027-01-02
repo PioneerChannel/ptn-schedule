@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T08:14:30",
+ "updated": "2027-01-02T09:03:13",
  "shows": [
   {
    "name": "Believer's Voice of Victory",
@@ -701,8 +701,8 @@
    "episodes": [
     {
      "id": "0080ea92-5bb1-41ab-8d75-b9050c9b1bd4",
-     "title": "GTS_S01E07_Right Choices-SNTV",
-     "description": "GTS_S01E07_Right Choices-SNTV - Gospel Time Square, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "title": "Right Choices",
+     "description": "Right Choices - Gospel Time Square, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
      "seconds": 1721,
      "airDate": "2027-01-02",
      "firstAired": "2027-01-02 10:00",
@@ -1194,14 +1194,25 @@
    "episodes": [
     {
      "id": "c1c83dcf-f052-458b-bd06-9e90d5a439fd",
-     "title": "Net_S1E05_GodGivesMeHope",
-     "description": "Net_S1E05_GodGivesMeHope - Lessons From the Bible with Pastor Doug, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "title": "God Gives Me Hope",
+     "description": "God Gives Me Hope - Lessons From the Bible with Pastor Doug, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
      "seconds": 1712,
      "airDate": "2027-01-02",
      "firstAired": "2027-01-02 10:30",
      "embed": "https://iframe.mediadelivery.net/embed/857438/c1c83dcf-f052-458b-bd06-9e90d5a439fd",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/c1c83dcf-f052-458b-bd06-9e90d5a439fd/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/c1c83dcf-f052-458b-bd06-9e90d5a439fd/thumbnail.jpg"
+    },
+    {
+     "id": "22cf1783-aedb-4aa7-bbdb-8c5218506565",
+     "title": "God Rewards Patience",
+     "description": "God Rewards Patience - Lessons From the Bible with Pastor Doug, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1710,
+     "airDate": "2027-01-02",
+     "firstAired": "2027-01-02 08:00",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/22cf1783-aedb-4aa7-bbdb-8c5218506565",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/22cf1783-aedb-4aa7-bbdb-8c5218506565/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/22cf1783-aedb-4aa7-bbdb-8c5218506565/thumbnail.jpg"
     }
    ]
   },
@@ -1711,8 +1722,8 @@
    "episodes": [
     {
      "id": "89b8951f-882f-4c26-92ad-1505c9d30458",
-     "title": "Show #4 - Obeying",
-     "description": "Show #4 - Obeying - Miss Charity's Diner, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "title": "Obeying",
+     "description": "Obeying - Miss Charity's Diner, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
      "seconds": 1735,
      "airDate": "2027-01-02",
      "firstAired": "2027-01-02 09:00",
@@ -1796,6 +1807,17 @@
     "Recent Episodes"
    ],
    "episodes": [
+    {
+     "id": "bcd7f9a6-ae5b-4713-8f21-4d4286803b70",
+     "title": "Appreciation Day",
+     "description": "Appreciation Day - Seasons, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1711,
+     "airDate": "2027-01-02",
+     "firstAired": "2027-01-02 07:00",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/bcd7f9a6-ae5b-4713-8f21-4d4286803b70",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/bcd7f9a6-ae5b-4713-8f21-4d4286803b70/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/bcd7f9a6-ae5b-4713-8f21-4d4286803b70/thumbnail.jpg"
+    },
     {
      "id": "9049f611-0250-4246-b26d-cb44d1ae5c21",
      "title": "Show 1 - Moving In CC",

@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T05:27:40",
+ "updated": "2027-01-02T08:14:30",
  "shows": [
   {
    "name": "Believer's Voice of Victory",
@@ -249,6 +249,38 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/10b5ab59-ca3a-4be4-9f55-eefc5dfb4621",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/10b5ab59-ca3a-4be4-9f55-eefc5dfb4621/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/10b5ab59-ca3a-4be4-9f55-eefc5dfb4621/thumbnail.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Faithville",
+   "image": "https://pioneerchannel.github.io/ptn-schedule/images/show-faithville-d97689.jpg",
+   "categories": [
+    "Pioneer Kids",
+    "Recent Episodes"
+   ],
+   "episodes": [
+    {
+     "id": "6e65cd32-cec4-450f-8fae-a89f763ed007",
+     "title": "Faithville - Show 7",
+     "description": "Faithville - Show 7 - Faithville, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1737,
+     "airDate": "2027-01-02",
+     "firstAired": "2027-01-02 06:00",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/6e65cd32-cec4-450f-8fae-a89f763ed007",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/6e65cd32-cec4-450f-8fae-a89f763ed007/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/6e65cd32-cec4-450f-8fae-a89f763ed007/thumbnail.jpg"
+    },
+    {
+     "id": "e099725f-f1d3-4062-b4c8-774660edcb9d",
+     "title": "Faithville - Show 3",
+     "description": "Faithville - Show 3 - Faithville, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1736,
+     "airDate": "2027-01-02",
+     "firstAired": "2027-01-02 08:30",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/e099725f-f1d3-4062-b4c8-774660edcb9d",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/e099725f-f1d3-4062-b4c8-774660edcb9d/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/e099725f-f1d3-4062-b4c8-774660edcb9d/thumbnail.jpg"
     }
    ]
   },
@@ -1666,6 +1698,27 @@
      "embed": "https://iframe.mediadelivery.net/embed/857438/3adcbcbe-6322-416e-bc76-c86bf51b8532",
      "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/3adcbcbe-6322-416e-bc76-c86bf51b8532/playlist.m3u8",
      "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/3adcbcbe-6322-416e-bc76-c86bf51b8532/thumbnail.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Miss Charity's Diner",
+   "image": "https://pioneerchannel.github.io/ptn-schedule/images/show-miss-charitys-diner-9f2ddd.jpg",
+   "categories": [
+    "Pioneer Kids",
+    "Recent Episodes"
+   ],
+   "episodes": [
+    {
+     "id": "89b8951f-882f-4c26-92ad-1505c9d30458",
+     "title": "Show #4 - Obeying",
+     "description": "Show #4 - Obeying - Miss Charity's Diner, as seen on Pioneer Television Network.\n\nWatch PTN live and on demand: https://pioneerchannel.com/",
+     "seconds": 1735,
+     "airDate": "2027-01-02",
+     "firstAired": "2027-01-02 09:00",
+     "embed": "https://iframe.mediadelivery.net/embed/857438/89b8951f-882f-4c26-92ad-1505c9d30458",
+     "hls": "https://vz-6ee13a2a-3dc.b-cdn.net/89b8951f-882f-4c26-92ad-1505c9d30458/playlist.m3u8",
+     "thumbnail": "https://vz-6ee13a2a-3dc.b-cdn.net/89b8951f-882f-4c26-92ad-1505c9d30458/thumbnail.jpg"
     }
    ]
   },
